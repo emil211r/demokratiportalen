@@ -1,0 +1,32 @@
+name: Test Demokratiportalen
+
+on:
+  workflow_dispatch:
+
+jobs:
+  scraper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Hent filerne
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer websocket-client
+        run: python -m pip install websocket-client
+
+      - name: Kør scraperen
+        run: python demokratiportalen_agent.py
+
+      - name: Gem resultatet
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: demokratiportalen-resultat
+          path: demokratiportalen_agent_data.json
+          if-no-files-found: warn
