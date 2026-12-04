@@ -1,0 +1,1273 @@
+{
+  "periode": {
+    "start": "2026-11-27",
+    "slut": "2026-12-14",
+    "timezone": "Europe/Copenhagen"
+  },
+  "soegeord": "\"Referat\" OR \"Dagsorden\"",
+  "antal_punkter": 74,
+  "antal_moeder": 38,
+  "soegelog": [
+    {
+      "dato": "2026-11-30",
+      "antal": 8
+    },
+    {
+      "dato": "2026-12-01",
+      "antal": 25
+    },
+    {
+      "dato": "2026-12-02",
+      "antal": 16
+    },
+    {
+      "dato": "2026-12-03",
+      "antal": 1
+    },
+    {
+      "dato": "2026-12-07",
+      "antal": 2
+    },
+    {
+      "dato": "2026-12-08",
+      "antal": 9
+    },
+    {
+      "dato": "2026-12-09",
+      "antal": 8
+    },
+    {
+      "dato": "2026-12-10",
+      "antal": 5
+    }
+  ],
+  "problemer": [
+    {
+      "dato": "2026-11-27",
+      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
+    },
+    {
+      "dato": "2026-11-28",
+      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
+    },
+    {
+      "dato": "2026-11-29",
+      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
+    },
+    {
+      "dato": "2026-12-04",
+      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
+    },
+    {
+      "dato": "2026-12-05",
+      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
+    },
+    {
+      "dato": "2026-12-06",
+      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
+    },
+    {
+      "dato": "2026-12-11",
+      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
+    },
+    {
+      "dato": "2026-12-12",
+      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
+    },
+    {
+      "dato": "2026-12-13",
+      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
+    },
+    {
+      "dato": "2026-12-14",
+      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
+    }
+  ],
+  "punkter": [
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=b9ba3776-16e0-4879-a2ec-2d9770f059fc&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=016bd70b-5efe-463a-b98f-cd82839e2a85",
+      "dato": "30.11.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Hjørring Kommune",
+      "moede": "Referat 30. november 2026 kl. 14.00 Arbejdsmarkeds-, Erhvervs- og Uddannelsesudvalget 2026-2029 - Mødelokale A, 6. sal, Jobcentret, Sct. Knuds Park 6, 9800 Hjørring",
+      "udvalg": "Arbejdsmarkeds-, Erhvervs- og Uddannelsesudvalget 2026-2029",
+      "originale_links": [
+        "https://dagsordener.hjoerring.dk/vis?id=d46b0c03-e71c-42f3-bde7-5a387a0d2648"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Arbejdsmarkeds-, Erhvervs- og Uddannelsesudvalget godkendte dagsordenen. Line Kraghede Jensen deltog ikke i mødet. Andreas Huus Andersen deltog ikke under punktets behandling."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=28c9ffaa-fa40-4002-a700-8a062effd774&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=22b43363-3e6c-4323-b9c1-d1284674ff62",
+      "dato": "30.11.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Thisted Kommune",
+      "moede": "Referat 30. november 2026 kl. 08.30 Erhvervs-, Arbejdsmarkeds-, Turisme- og Landdistriktsudvalget - Asylgade 22, Mødelokale 4",
+      "udvalg": "Erhvervs-, Arbejdsmarkeds-, Turisme- og Landdistriktsudvalget",
+      "originale_links": [
+        "https://dagsordener.thisted.dk/vis?id=4022f8d2-2d23-4751-bf02-9f1d9be826da"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Mødet i Erhvervs-, Arbejdsmarkeds-, Turisme- og Landdistriktsudvalget handlede om godkendelsen af dagsordenen, hvilket var det første punkt ifølge udvalgets forretningsorden. Der var ingen bemærkninger under kategorierne politikker, strategier, planer, økonomiske eller andre konsekvenser. Det blev foreslået, at dagsordenen blev godkendt, og dette blev besluttet. Mødet fandt sted den 30. november 2026 i Thisted Kommune."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=60743a60-1b1c-4f2a-bdc8-0862dfc7984c&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=73d55d69-75ad-4d2e-b48a-b8f6939083d6",
+      "dato": "30.11.2026",
+      "titel": "Forslag til næste mødes dagsorden",
+      "kommune": "Rebild Kommune",
+      "moede": "Dagsorden 30. november 2026 kl. 08.30 Ældrerådet - Mødelokale 2.01 - Sundhedshuset",
+      "udvalg": "Ældrerådet",
+      "originale_links": [
+        "https://dagsordener.rebild.dk/vis?id=f6ae8122-0150-4d6d-b08f-f1283db4dbf8"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Ældrerådet behandlede forslaget til næste mødes dagsorden, som inkluderede en orientering om moderniseringsplanen samt udarbejdelse af et årshjul for 2027."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=cf2c33bf-5754-416a-af12-67c545afe29c&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=9270552b-175c-4e0e-ae5c-790385f96c5b",
+      "dato": "30.11.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Referat 30. november 2026 kl. 15.30 Kultur-, Fritid- og Landdistriktsudvalget - Administrationsbygningen i Løgstør, Lokale 328",
+      "udvalg": "Kultur-, Fritid- og Landdistriktsudvalget",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=8aefab9c-74ff-443d-9571-b3bb7e310e90"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Kultur-, Fritids- og Landdistriktsudvalget godkendte dagsordenen. Der var ingen fraværende medlemmer ved mødet. Godkendelse af dagsordenen er et fast punkt på møderne og blev behandlet i overensstemmelse med forretningsordenen for Økonomiudvalg og stående udvalg § 5, stk. 2. Sagen var udgiftsneutral, og der blev ikke gjort bemærkninger til konsekvenser, organisering eller kommunikation."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=a0a36efe-9f50-4f88-901c-fd9db68ab73f&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=92bbf1ef-2083-4f0b-9510-717c7f5454ad",
+      "dato": "30.11.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Referat 30. november 2026 kl. 08.00 Teknik-, Miljø- og Klimaudvalget - Løgstør - tidligere Byrådssal",
+      "udvalg": "Teknik-, Miljø- og Klimaudvalget",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=b53955f4-30d5-4339-a0af-3269e857a1e2"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Dagsordenen blev godkendt på mødet i Teknik-, Miljø- og Klimaudvalget. Der var ingen bemærkninger til konsekvenser, organisering, kommunikation, lovgrundlag, økonomi eller procesplan, og sagen var udgiftsneutral. Indstillingen til mødet var, at dagsordenen skulle godkendes, hvilket blev besluttet."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=28c9ffaa-fa40-4002-a700-8a062effd774&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=a3d1451e-7229-4e9a-9a17-ccd80ecabd29",
+      "dato": "30.11.2026",
+      "titel": "Orientering fra formanden, medlemmer og direktør",
+      "kommune": "Thisted Kommune",
+      "moede": "Referat 30. november 2026 kl. 08.30 Erhvervs-, Arbejdsmarkeds-, Turisme- og Landdistriktsudvalget - Asylgade 22, Mødelokale 4",
+      "udvalg": "Erhvervs-, Arbejdsmarkeds-, Turisme- og Landdistriktsudvalget",
+      "originale_links": [
+        "https://dagsordener.thisted.dk/vis?id=4022f8d2-2d23-4751-bf02-9f1d9be826da"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Formanden, øvrige medlemmer og direktøren behandlede sagen. Ingen yderligere punkter blev tilføjet til referatet. Beslutning blev ikke nævnt."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=0850423b-6dfd-4f76-ac87-a4d3305cecbc&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=e5b14ab0-9bef-42a4-85ba-e94023c6235c",
+      "dato": "30.11.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Hjørring Kommune",
+      "moede": "Referat 30. november 2026 kl. 12.00 Arbejdsmarkeds-, Erhvervs- og Uddannelsesudvalget 2026-2029 - Mødelokale A, 6. sal, Jobcentret, Sct. Knuds Park 6, 9800 Hjørring",
+      "udvalg": "Arbejdsmarkeds-, Erhvervs- og Uddannelsesudvalget 2026-2029",
+      "originale_links": [
+        "https://dagsordener.hjoerring.dk/vis?id=dd9d3fac-ea22-4635-b629-69d7988527eb"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Arbejdsmarkeds-, Erhvervs- og Uddannelsesudvalget godkendte dagsordenen. Line Kraghede Jensen, Andreas Huus Andersen og Daniel Vestergaard deltog ikke i mødet."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=1166f71b-94f4-41fa-95e7-d891767b6c7d&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=fdb3485d-b3c5-404b-9eea-00da9ad81395",
+      "dato": "30.11.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Thisted Kommune",
+      "moede": "Referat af tillægsdagsorden 30. november 2026 kl. 08.30 Erhvervs-, Arbejdsmarkeds-, Turisme- og Landdistriktsudvalget - Asylgade 22, Mødelokale 4",
+      "udvalg": "Erhvervs-, Arbejdsmarkeds-, Turisme- og Landdistriktsudvalget",
+      "originale_links": [
+        "https://dagsordener.thisted.dk/vis?id=c5446162-fd24-4073-9857-80783312449b"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Dagsordenen til mødet i Erhvervs-, Arbejdsmarkeds-, Turisme- og Landdistriktsudvalget blev godkendt i overensstemmelse med forretningsordenen, som krævede, at dagsordenen blev godkendt som første punkt. Der var ingen bemærkninger under politikker, strategier eller planer, og der var heller ingen økonomiske eller andre konsekvenser at bemærke. Mødet blev afholdt den 30. november 2026, og indstillingen til godkendelse blev fulgt."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=66dc49f7-7757-4247-aa1b-ab83152c10ae&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=08b9403a-0497-4572-abbd-b1d496427e0d",
+      "dato": "01.12.2026",
+      "titel": "Udvalget for Social, Sundhed og Beskæftigelses godkendelse af referatet",
+      "kommune": "Morsø Kommune",
+      "moede": "Dagsorden 1. december 2026 kl. 14.00 Udvalget for Social, Sundhed og Beskæftigelse - Mødelokale 400, Jernbanevej 7",
+      "udvalg": "Udvalget for Social, Sundhed og Beskæftigelse",
+      "originale_links": [
+        "https://dagsordener.mors.dk/vis?id=17d4b1fa-b94b-46c7-a749-c30d9c5e022d"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Referatet blev godkendt på mødet i Udvalget for Social, Sundhed og Beskæftigelse den 1. december 2026."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=6096f6af-e060-4317-a18c-476be388a995&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=0a7583d4-1092-4543-bccf-cbcb71a1b83c",
+      "dato": "01.12.2026",
+      "titel": "Orienteringssag: Status på arbejdet i Sundhedsråd Limfjorden",
+      "kommune": "Rebild Kommune",
+      "moede": "Referat 1. december 2026 kl. 15.00 Sundheds- og Ældreudvalget - Tandklinikken, Mastrupvej 75, 9530 Støvring og Støvring Ældrecenter (salen), Mastruplundvej 2L, 9530 Støvring",
+      "udvalg": "Sundheds- og Ældreudvalget",
+      "originale_links": [
+        "https://dagsordener.rebild.dk/vis?id=f22ee261-ee1d-4585-9177-32de2183cb31"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** \nSundheds- og Ældreudvalget blev orienteret om referatet fra mødet den 2. november 2026 i Sundhedsråd Limfjorden, der fandt sted på Sallingsund Færgekro. Udvalget blev også præsenteret for dagsordenen til intromødet den 9. november 2026, som skulle afholdes i Regionsrådssalen i Regionshuset. Der blev givet en status af udvalgsformanden. Orienteringen blev taget til efterretning. Peter Hjulmann deltog ikke i behandlingen af sagen."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=bdb7981d-c8a4-4108-b303-700cc9c718f8&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=2099650b-e028-4052-afef-2665eaf00cf8",
+      "dato": "01.12.2026",
+      "titel": "Orientering fra formanden, medlemmerne og direktøren",
+      "kommune": "Thisted Kommune",
+      "moede": "Referat 1. december 2026 kl. 12.30 Social- og Seniorudvalget - Asylgade 22, Mødelokale 1",
+      "udvalg": "Social- og Seniorudvalget",
+      "originale_links": [
+        "https://dagsordener.thisted.dk/vis?id=935e5801-a8f6-4f2e-b677-14310f5cae0d"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Formanden orienterede om et møde med Peer Thy fra Autismeforeningen Kreds Limfjord og Handicaprådet. Der blev oplyst om en kort status på Sundhedsreformen, og det blev nævnt, at et påbud i hjemmeplejen team Nordthy-Hannæs var blevet ophævet. Desuden havde Børne-, Ældre- og Boligministeriet den 16. november oplyst, at 25 mio. kr. ville blive fordelt til landets kommuner til velfærdsteknologi baseret på antallet af ældre borgere. Thisted Kommune modtog 222,000 kr., og disse midler blev brugt til at købe Carino-badestole til alle plejecentre. Ekstra information fra Ældre-/Seniorrådets møder i flere måneder blev vedlagt til orientering."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=1251f3e0-5f75-44ce-8807-f22f93ef9e2b&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=3090b2a5-e23c-4653-aad3-640f6212f4ba",
+      "dato": "01.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Thisted Kommune",
+      "moede": "Referat 1. december 2026 kl. 13.00 Børne- og Familieudvalget - Asylgade 22, Mødelokale 4",
+      "udvalg": "Børne- og Familieudvalget",
+      "originale_links": [
+        "https://dagsordener.thisted.dk/vis?id=582e8fd4-e068-4f29-a482-c6d42f17b517"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Børne- og Familieudvalget afholdt møde den 1. december 2026, hvor dagsordenen blev godkendt som første punkt i overensstemmelse med forretningsordenen. Der var ingen bemærkninger under politikker, strategier, planer, økonomiske eller andre konsekvenser. Indstillingen til godkendelse af dagsordenen blev fulgt, og dagsordenen blev godkendt."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=66dc49f7-7757-4247-aa1b-ab83152c10ae&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=30c2dbb5-1936-4ca2-a18e-aa5f760575e7",
+      "dato": "01.12.2026",
+      "titel": "Vedtægter for Seniorrådet 2026-2029",
+      "kommune": "Morsø Kommune",
+      "moede": "Dagsorden 1. december 2026 kl. 14.00 Udvalget for Social, Sundhed og Beskæftigelse - Mødelokale 400, Jernbanevej 7",
+      "udvalg": "Udvalget for Social, Sundhed og Beskæftigelse",
+      "originale_links": [
+        "https://dagsordener.mors.dk/vis?id=17d4b1fa-b94b-46c7-a749-c30d9c5e022d"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Administrationen indstillede, at de reviderede vedtægter godkendes. Vedtægterne blev gennemgået og opdateret i forbindelse med valg til Seniorrådet for perioden 2026-2029 for at være i overensstemmelse med gældende ældrelov §§ 34-37. Ændringer inkluderer opdateret lovgrundlag fra socialområdet til ældreloven, tidssvarende formuleringer, præciseringer om inhabilitet, ændringer i mødeafholdelse, og sammensætning for valgperioden, samt henvisninger til høringsretningslinjer. Dispensationen er søgt hos Ældreministeriet for at fortsætte med fire medlemmer af Seniorrådet i valgperioden, og eventuelle konsekvenser afventes. Direktionen drøftede sagen den 23. november 2026, og Udvalget for Social, Sundhed og Beskæftigelse tiltrådte den 1. december 2026. De endeligt godkendte vedtægter vil blive offentliggjort på kommunens hjemmeside."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=b7561129-2a43-4453-a917-f03fbfbc5603&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=408a06e8-fe63-42d3-ae45-277ce080b195",
+      "dato": "01.12.2026",
+      "titel": "Evaluering af fælles dialogmøde",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Referat 1. december 2026 kl. 16.00 Børne- og Familieudvalget - Mødelokale Aggersborg",
+      "udvalg": "Børne- og Familieudvalget",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=fb666c98-5135-44f1-bf17-114572706a91"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Børne- og Familieudvalget afholdt den 20. oktober 2026 et fælles dialogmøde på Aars Skole med bestyrelserne og lederne for skole- og dagtilbudsområdet for at drøfte budgettet for 2027-2030 og udkast til 2030-udviklingsplanen. Drøftelserne fra mødet blev evalueret i dette punkt, hvor det blev bemærket, at udviklingsplanen generelt blev støttet, men der blev efterlyst mere præcise indsatser. Planen ønskes sendt i høring før endelig vedtagelse. AULA-systemet blev oplevet som velfungerende, og der blev diskuteret forskellige synspunkter om, hvilket alderstrin Chromebooks skal udleveres. Drøftelserne fremmedes i et godt samarbejde med tilfredshed over budgetgennemgangen. Det blev besluttet, at udviklingsplanen skulle sendes i høring, at digitaliseringsplanen skal drøftes igen i 2027, og at øvrig orientering blev taget til efterretning. Christina Haaning Normand var fraværende ved beslutningen. Administrationens indstillinger blev godkendt."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=b7561129-2a43-4453-a917-f03fbfbc5603&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=41b566bb-288d-4db2-a676-96c105e3965a",
+      "dato": "01.12.2026",
+      "titel": "Øget udslusning fra specialklasser til almenklasser",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Referat 1. december 2026 kl. 16.00 Børne- og Familieudvalget - Mødelokale Aggersborg",
+      "udvalg": "Børne- og Familieudvalget",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=fb666c98-5135-44f1-bf17-114572706a91"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Den 11. august 2026 gav Børne- og Familieudvalget forvaltningen mandat til at fremlægge modeller for øget udslusning fra specialklasser til almenklasser. Arbejdsgruppen kunne ikke enes om en model, derfor blev seks modeller foreslået sendt i høring. Modellerne omfatter forskellige tilgange til visitation og udslusning, herunder forstærket visitation, nedlæggelse af pladser, økonomiske incitamenter, og visitation til mindre skoler. Blandt modellerne findes også en kombineret model, der indeholder elementer fra flere af de enkelte forslag. Forvaltningen anbefalede, at modellerne blev sendt i høring inden politisk stillingtagen. Arbejdsgruppens indvendinger og de mulige konsekvenser blev drøftet. Administrationens indstillinger om høringsproces og involvering af de høringsberettigede parter blev godkendt. Sagen skal behandles igen af Børne- og Familieudvalget efter høringsfasen."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=b7561129-2a43-4453-a917-f03fbfbc5603&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=490f9f56-9794-42b1-aaf9-f7a4c9487fbd",
+      "dato": "01.12.2026",
+      "titel": "Valgfrihed mellem dagpleje og vuggestue",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Referat 1. december 2026 kl. 16.00 Børne- og Familieudvalget - Mødelokale Aggersborg",
+      "udvalg": "Børne- og Familieudvalget",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=fb666c98-5135-44f1-bf17-114572706a91"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Børne- og Familieudvalget gav den 11. august 2026 mandat til forvaltningen til at komme med forslag om valgfrihed mellem dagpleje og vuggestue i kommunen. Arbejdsgruppen, der bestod af forskellige ledere, var ikke enig om en model, og derfor anbefalede forvaltningen at sende tre modeller i høring, før der træffes en politisk beslutning. Altså blev tre modeller præsenteret: Status quo uden store ændringer, den rationelle model med justeringer efter geografisk behov, og den udvidede model med fuld valgfrihed og flere tilbud. Forvaltningen indstillede, at modellerne blev sendt til høring og godkendte også en fjerde \"kombimodel\" til høring. Modellerne blev anmeldt for høring, og der blev arrangeret et dialogmøde for at behandle høringssvar. Der blev besluttet en opfølgning af sagen i Børne- og Familieudvalget den 2. marts 2027."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=ac9b2679-2254-45d9-a046-554b3c36c0be&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=55a01b3a-8e23-4ca3-9275-ea04a311702d",
+      "dato": "01.12.2026",
+      "titel": "Orientering fra Det Forberedende Sundhedsråd",
+      "kommune": "Hjørring Kommune",
+      "moede": "Referat 1. december 2026 kl. 08.30 Sundheds- Ældre- og Handicapudvalget 2026-2029 - Mødelokale 122",
+      "udvalg": "Sundheds- Ældre- og Handicapudvalget 2026-2029",
+      "originale_links": [
+        "https://dagsordener.hjoerring.dk/vis?id=5d9bd6a7-746f-4da5-b873-afee8e2a0902"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Udvalgsformanden orienterede om status på Det Forberedende Sundhedsråds arbejde. Dagsordener og referater fra rådet kunne ses via en angivet kilde. Direktøren for Sundhed, Ældre og Handicap indstillede, at Sundheds-, Ældre- og Handicapudvalget tog orienteringen til efterretning. Udvalget tog orienteringen til efterretning. Pernille Buhelt (A) deltog ikke i behandlingen af punktet, og Line Kraghede Jensen (A) deltog ikke i mødet."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=51d8bc5b-d458-48a7-8fc4-82d07c2c63c3&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=5c41f887-8468-458e-95d9-708a0495ad1f",
+      "dato": "01.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Thisted Kommune",
+      "moede": "Referat 1. december 2026 kl. 14.00 Klima-, Miljø- og Teknikudvalget - Hurup, Mødelokale 1",
+      "udvalg": "Klima-, Miljø- og Teknikudvalget",
+      "originale_links": [
+        "https://dagsordener.thisted.dk/vis?id=94d9dcd9-1dd7-4ad9-826c-86424dea1adc"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Mødet i Klima-, Miljø- og Teknikudvalget den 1. december 2026 indledtes med godkendelse af dagsordenen i overensstemmelse med forretningsordenen for de stående udvalg i Thisted Kommune. Dagsordenen blev godkendt uden bemærkninger. Ingen økonomiske eller andre konsekvenser blev bemærket."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=66dc49f7-7757-4247-aa1b-ab83152c10ae&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=61ef9fa0-0800-4e58-a2b3-21d14af01541",
+      "dato": "01.12.2026",
+      "titel": "Orientering fra møder i Sundhedsrådet",
+      "kommune": "Morsø Kommune",
+      "moede": "Dagsorden 1. december 2026 kl. 14.00 Udvalget for Social, Sundhed og Beskæftigelse - Mødelokale 400, Jernbanevej 7",
+      "udvalg": "Udvalget for Social, Sundhed og Beskæftigelse",
+      "originale_links": [
+        "https://dagsordener.mors.dk/vis?id=17d4b1fa-b94b-46c7-a749-c30d9c5e022d"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Udvalget for Social, Sundhed og Beskæftigelse blev den 1. december 2026 orienteret af formanden om det seneste møde i Sundhedsrådet. Orienteringen omfattede diskussioner og beslutninger med relevans for Morsø Kommune, der berører tværsektorielle indsatser samt samarbejdet mellem kommuner, almen praksis og sygehusvæsenet. Formålet var at sikre udvalgets indsigt i Sundhedsrådets arbejde og det tværsektorielle samarbejde. Der blev ingen økonomiske eller andre konsekvenser bemærket. Næste sundhedsrådsmøde blev planlagt til den 8. december 2026, mens et borgermøde er planlagt til den 10. februar 2027 i Thisted med mødeindkaldelse tilgængelig."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=bdb7981d-c8a4-4108-b303-700cc9c718f8&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=711005c7-1d52-40a0-9534-131acfed1025",
+      "dato": "01.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Thisted Kommune",
+      "moede": "Referat 1. december 2026 kl. 12.30 Social- og Seniorudvalget - Asylgade 22, Mødelokale 1",
+      "udvalg": "Social- og Seniorudvalget",
+      "originale_links": [
+        "https://dagsordener.thisted.dk/vis?id=935e5801-a8f6-4f2e-b677-14310f5cae0d"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Social- og Seniorudvalget godkendte dagsordenen til mødet den 1. december 2026 i overensstemmelse med forretningsordenen for de stående udvalg i Thisted Kommune. Der var ingen bemærkninger til politikker, strategier, planer, økonomiske eller andre konsekvenser. Indstillingen var til godkendelse, hvilket blev beslutningen."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=ac9b2679-2254-45d9-a046-554b3c36c0be&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=7990bfff-e4ee-4222-ae60-51e3fa25bc14",
+      "dato": "01.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Hjørring Kommune",
+      "moede": "Referat 1. december 2026 kl. 08.30 Sundheds- Ældre- og Handicapudvalget 2026-2029 - Mødelokale 122",
+      "udvalg": "Sundheds- Ældre- og Handicapudvalget 2026-2029",
+      "originale_links": [
+        "https://dagsordener.hjoerring.dk/vis?id=5d9bd6a7-746f-4da5-b873-afee8e2a0902"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Sundheds-, Ældre- og Handicapudvalget godkendte dagsordenen. Der var afbud fra Line Kraghede Jensen (A)."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=6d3a9451-e1d8-4ede-92e9-b7ce2725d314&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=85054b43-1c6a-4304-8f56-109408f1bbab",
+      "dato": "01.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Hjørring Kommune",
+      "moede": "Referat 1. december 2026 kl. 13.30 Teknik- og Miljøudvalget 2026-2029 - Mødelokale 049",
+      "udvalg": "Teknik- og Miljøudvalget 2026-2029",
+      "originale_links": [
+        "https://dagsordener.hjoerring.dk/vis?id=762fe2ca-70de-4fe8-b531-0b050a6235a9"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Teknik- og Miljøudvalget godkendte dagsordenen efter indstilling fra Direktøren for Kultur, Teknik og Miljø."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=6096f6af-e060-4317-a18c-476be388a995&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=8f4c713e-0e29-483c-98a3-793fd64a5dbf",
+      "dato": "01.12.2026",
+      "titel": "Beslutningssag: Godkendelse af dagsorden",
+      "kommune": "Rebild Kommune",
+      "moede": "Referat 1. december 2026 kl. 15.00 Sundheds- og Ældreudvalget - Tandklinikken, Mastrupvej 75, 9530 Støvring og Støvring Ældrecenter (salen), Mastruplundvej 2L, 9530 Støvring",
+      "udvalg": "Sundheds- og Ældreudvalget",
+      "originale_links": [
+        "https://dagsordener.rebild.dk/vis?id=f22ee261-ee1d-4585-9177-32de2183cb31"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Forvaltningen indstillede, at Sundheds- og Ældreudvalget godkendte dagsordenen. Dette blev godkendt. Peter Hjulmann deltog ikke i behandlingen af sagen."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=b7561129-2a43-4453-a917-f03fbfbc5603&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=a443ef19-a2cd-45f1-b1ea-b7fa8cd4a750",
+      "dato": "01.12.2026",
+      "titel": "Henvendelse fra bestyrelsen i Valhalla",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Referat 1. december 2026 kl. 16.00 Børne- og Familieudvalget - Mødelokale Aggersborg",
+      "udvalg": "Børne- og Familieudvalget",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=fb666c98-5135-44f1-bf17-114572706a91"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** På mødet i Børne- og Familieudvalget den 29. september 2026 blev administrationens indstilling om at udsætte sagen om etablering af en vuggestue i Børnehaven Valhalla i Farsø til den 1. december 2026 godkendt. Behovet for vuggestuepladser blev drøftet, og det blev besluttet at vente på anbefalinger fra en arbejdsgruppe om \"Valgfrihed mellem dagpleje og vuggestue\". På mødet den 1. december 2026 blev sagen yderligere udsat til den 2. marts 2027, så der kunne afholdes en høring af arbejdsgruppens tre forslag. Formålet med ansøgningen er at sidestille Valhalla med andre institutioner i byen, men det blev vurderet, at en udvidelse kunne påvirke dagplejen negativt. Det blev oplyst, at Valhalla kan etablere vuggestuepladser uden ekstra omkostninger, når der er behov."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=66dc49f7-7757-4247-aa1b-ab83152c10ae&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=a6180efc-cbeb-4ef3-b9b6-842c46a89eea",
+      "dato": "01.12.2026",
+      "titel": "Frivillighedsmidler 2027 (§ 18 midler)",
+      "kommune": "Morsø Kommune",
+      "moede": "Dagsorden 1. december 2026 kl. 14.00 Udvalget for Social, Sundhed og Beskæftigelse - Mødelokale 400, Jernbanevej 7",
+      "udvalg": "Udvalget for Social, Sundhed og Beskæftigelse",
+      "originale_links": [
+        "https://dagsordener.mors.dk/vis?id=17d4b1fa-b94b-46c7-a749-c30d9c5e022d"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** På mødet i Direktionen den 16. november 2026 blev fordelingen af frivillighedsmidler for 2027 drøftet. Senere, på mødet i Udvalget for Social, Sundhed og Beskæftigelse den 1. december 2026, godkendte udvalget fordelingen af midlerne, som blev indstillet af Det Frivillige Samråd. Samrådet havde behandlet 15 ansøgninger, hvoraf 2 fik afslag grundet formue, og udarbejdet et fordelingsskema. Det Frivillige Samråd foretog også ændringer i retningslinjerne, hvilket blandt andet inkluderede forhøjelse af formueloftet fra 30.000 kr. til 40.000 kr. og justering af grundtilskuddene til foreninger baseret på medlemsantal. Disse ændringer blev taget til efterretning af udvalget. Det samlede beløb til fordeling i 2027 var 222.480 kr., med specificerede hensættelser til forskellige formål. Referaterne fra Det Frivillige Samråds møder var vedhæftet som bilag."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=6d3a9451-e1d8-4ede-92e9-b7ce2725d314&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=c0d0c9bc-7ab4-4471-ba9f-df84314d4b94",
+      "dato": "01.12.2026",
+      "titel": "Delvis nedlæggelse af Gl. Sindalvej, 9870 Sindal mod Jerupvej/Bindslevvej",
+      "kommune": "Hjørring Kommune",
+      "moede": "Referat 1. december 2026 kl. 13.30 Teknik- og Miljøudvalget 2026-2029 - Mødelokale 049",
+      "udvalg": "Teknik- og Miljøudvalget 2026-2029",
+      "originale_links": [
+        "https://dagsordener.hjoerring.dk/vis?id=762fe2ca-70de-4fe8-b531-0b050a6235a9"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Teknik- og Miljøudvalget godkendte den 16. juni 2026 at sende et forslag om delvis nedlæggelse af Gl. Sindalvej i offentlig høring, som nu er afsluttet. Byrådet skal beslutte om vejen skal nedlægges delvist. Krydset Bindslevvej/Oremosevej/Jerupvej/Gl. Sindalvej er det mest uheldsbelastede på landet med ni uheld siden 2012. Høringssvarene, 11 i alt, udtrykte bekymring for omvejskørsel, men administrationen mener, at nedlæggelse vil reducere antal konfliktpunkter og har vurderet, at det vil medføre færre gener og kun et minuts ekstra køretid for 300 trafikanter. En rundkørsel foreslået af høringsdeltagerne vil koste 5 mio. kr. og anses ikke som omkostningseffektiv. Administrativt anbefales delvis nedlæggelse af Gl. Sindalvej for at forbedre trafiksikkerheden. Teknik- og Miljøudvalget besluttede at anbefale Byrådet delvist at nedlægge Gl. Sindalvej med et flertal."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=ac9b2679-2254-45d9-a046-554b3c36c0be&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=cff96808-4e2c-43ac-b24f-507c810d5f9c",
+      "dato": "01.12.2026",
+      "titel": "Orientering om den fleksible SOSU-uddannelse",
+      "kommune": "Hjørring Kommune",
+      "moede": "Referat 1. december 2026 kl. 08.30 Sundheds- Ældre- og Handicapudvalget 2026-2029 - Mødelokale 122",
+      "udvalg": "Sundheds- Ældre- og Handicapudvalget 2026-2029",
+      "originale_links": [
+        "https://dagsordener.hjoerring.dk/vis?id=5d9bd6a7-746f-4da5-b873-afee8e2a0902"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Sundheds-, Ældre- og Handicapudvalget blev orienteret om den fleksible SOSU-uddannelse, et samarbejde mellem Hjørring Kommune og SOSU Nord. Uddannelsen har til formål at styrke rekrutteringen og uddannelsen af kommende social- og sundhedsmedarbejdere med øget fleksibilitet og særlige understøttende indsatser for flersprogede medarbejdere. Det første flersprogede hold i Nordjylland gennemførte uddannelsen fra 18. november 2024 til 13. november 2026 med et frafald på tre ud af 20 elever. Udvalget tog orienteringen til efterretning, og plancher fra præsentationen blev vedlagt referatet. Line Kragehede Jensen (A) deltog ikke i mødet."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=51d8bc5b-d458-48a7-8fc4-82d07c2c63c3&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=d6998ad0-c80e-4895-a52f-fb65a9b0c6ce",
+      "dato": "01.12.2026",
+      "titel": "Orientering fra formanden, medlemmer og direktør",
+      "kommune": "Thisted Kommune",
+      "moede": "Referat 1. december 2026 kl. 14.00 Klima-, Miljø- og Teknikudvalget - Hurup, Mødelokale 1",
+      "udvalg": "Klima-, Miljø- og Teknikudvalget",
+      "originale_links": [
+        "https://dagsordener.thisted.dk/vis?id=94d9dcd9-1dd7-4ad9-826c-86424dea1adc"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Mette Kjærulff orienterede fra Kystvandrådet og den kommende dagsorden for Nationalpark Thy."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=7a7a0549-ecea-413b-95fe-a8e6e7577eac&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=e61b27cf-14aa-40f2-ac7f-0713ecd27201",
+      "dato": "01.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Referat 1. december 2026 kl. 14.00 Kommunalt lægeligt udvalg - Gundestrupgaard",
+      "udvalg": "Kommunalt lægeligt udvalg",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=0387cfa1-9340-42dc-843d-799ab2fe4869"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Dagsordenpunktet omhandlede godkendelse af dagsordenen ved mødet i Kommunalt Lægeligt Udvalg. Indstillingen var, at dagsordenen skulle godkendes, hvilket blev godkendt af udvalget. Sagen havde ingen relevant lovgrundlag og var udgiftsneutral."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=93af1a8c-ff62-4b90-a3cf-87b73dba2403&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=e7dcd522-77e8-489f-8e0b-cff09711f571",
+      "dato": "01.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Referat 1. december 2026 kl. 12.00 Beskæftigelsesudvalget - Mødelokale Aggersborg",
+      "udvalg": "Beskæftigelsesudvalget",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=e67a8afb-49c1-473d-91e3-62bbadb9e405"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** På mødet i Beskæftigelsesudvalget blev godkendelsen af dagsordenen behandlet som et fast punkt. Der var ingen bemærkninger til forventede konsekvenser, organisering, kommunikation, lovgrundlag eller økonomi, da punktet var udgiftsneutralt. Det blev indstillet, at dagsordenen skulle godkendes. Mødet blev afholdt med fravær af Birgitte Sørensen og Thomas Nordahl. Dagsordenen blev godkendt."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=b7561129-2a43-4453-a917-f03fbfbc5603&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=eddcdd3d-530a-4751-9b1c-6c218c1de92f",
+      "dato": "01.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Referat 1. december 2026 kl. 16.00 Børne- og Familieudvalget - Mødelokale Aggersborg",
+      "udvalg": "Børne- og Familieudvalget",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=fb666c98-5135-44f1-bf17-114572706a91"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** \nGodkendelse af dagsorden var et fast punkt på møderne i Børne- og Familieudvalget. Indstillingen om, at dagsordenen skulle godkendes, blev godkendt. Christina Haaning Normand var fraværende. Der var ingen bemærkninger til konsekvenser, organisering, kommunikation, lovgrundlag, økonomi eller procesplan."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=93af1a8c-ff62-4b90-a3cf-87b73dba2403&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=f462f0b0-ad32-4877-8cc0-7fd2c62d476d",
+      "dato": "01.12.2026",
+      "titel": "Status Udviklingsplan 2023 - 2026 for Uddannelses- og Arbejdsmarkedsafdelingen",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Referat 1. december 2026 kl. 12.00 Beskæftigelsesudvalget - Mødelokale Aggersborg",
+      "udvalg": "Beskæftigelsesudvalget",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=e67a8afb-49c1-473d-91e3-62bbadb9e405"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** På mødet den 6. marts 2026 blev Beskæftigelsesudvalget orienteret om status på Udviklingsplan 2023 - 2026 for Uddannelses- og Arbejdsmarkedsafdelingen. Udviklingsplanen blev godkendt i januar 2023, og siden da har der været kvartalsvise opfølgningsrapporter til udvalget. Status omfattede en række temaer, herunder samarbejde med virksomheder, ungeindsats, etablering af fritidsjob og tidlig indsats for at reducere langtidsledighed. Antallet af unge kontanthjælpsmodtagere og sygedagpengemodtagere er blevet vurderet og håndteret. Et fokus var også på digitalisering og brug af AI inden for beskæftigelsesområdet. Beskæftigelsesudvalget besluttede ikke at forlænge ”Ny styrket indsats” for sygedagpenge. Orienteringen blev taget til efterretning, og medlemmerne Birgitte Sørensen og Thomas Nordahl var fraværende."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=b7561129-2a43-4453-a917-f03fbfbc5603&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=f8003385-e5bf-44ff-8767-747ea6157f32",
+      "dato": "01.12.2026",
+      "titel": "Decentrale dialogmøder 2027",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Referat 1. december 2026 kl. 16.00 Børne- og Familieudvalget - Mødelokale Aggersborg",
+      "udvalg": "Børne- og Familieudvalget",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=fb666c98-5135-44f1-bf17-114572706a91"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Børne- og Familieudvalget vedtog den 13. januar 2026 at fortsætte afholdelsen af decentrale dialogmøder i 2027. Det blev besluttet, at møderne skulle inddrage bestyrelser fra skoler, dagtilbud og specialskoler. Forvaltningen foreslog en plan for møderne, som blev godkendt: den 15. april på Gedsted Skole, den 19. april i Børnehuset Ranum, den 21. april på Limfjordsskolen i Løgstør, og et fællesmøde den 26. oktober på Hornum Skole. Møderne bestod af oplæg og gruppedrøftelser, og dagsordnerne blev udarbejdet af forvaltningen. Formålet var at fortsætte og udvikle dialogen mellem bestyrelser, ledere og udvalget. Sagen blev afgjort i Børne- og Familieudvalget og blev betegnet som udgiftsneutral. Christina Haaning Normand var fraværende ved beslutningen."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=5027179f-f656-4e5a-aabd-70b7d5058963&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=1519883e-968f-430a-a915-061811e2602c",
+      "dato": "02.12.2026",
+      "titel": "Regnskabet for Mors-Thy Håndbold Akademi 2025-2026",
+      "kommune": "Morsø Kommune",
+      "moede": "Dagsorden 2. december 2026 kl. 14.00 Udvalget for Børn, Kultur og Turisme - Mødelokale 400",
+      "udvalg": "Udvalget for Børn, Kultur og Turisme",
+      "originale_links": [
+        "https://dagsordener.mors.dk/vis?id=9cd1de57-1b0c-4908-a39a-536ae340cbe1"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Direktionen og Udvalget for Børn, Kultur og Turisme tog regnskabet for 2025-2026 for Mors-Thy Håndbold Akademi til efterretning. Regnskabet viste et overskud på 121.153 kr., og akademiet modtog et tilskud på 718.000 kr. fra Morsø Kommune. Egenkapitalen steg til 281.945 kr. BDO vurderede, at regnskabet gav et retvisende billede af institutionens finansielle stilling. Bestyrelsen påpegede effektiv styring af økonomien og et tæt samarbejde med flere partnere, herunder Morsø Kommune og sponsorer. Akademiet havde en stigning i elevtallet til 61 elever. Lånet på 200.000 kr. fra kommunen blev afdraget som planlagt."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=0e67f994-0f9e-453b-9176-95ec343f218d&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=1fdff85b-b8bb-4e78-96fd-c012bd0f06c6",
+      "dato": "02.12.2026",
+      "titel": "Beslutningssag: Evaluering af tildelingsmodel på skoleområdet - i høring",
+      "kommune": "Rebild Kommune",
+      "moede": "Referat 2. december 2026 kl. 13.00 Børne- og Familieudvalget - Mødelokale 2A - Rådhuset i Støvring",
+      "udvalg": "Børne- og Familieudvalget",
+      "originale_links": [
+        "https://dagsordener.rebild.dk/vis?id=4172a68e-8aad-4966-8b75-bcec392e985c"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Børne- og Familieudvalget behandlede et forslag om at justere tildelingsmodellen for skoleområdet på baggrund af en evaluering. Forvaltningen indstillede, at forslaget skulle sendes i høring ved skolebestyrelser med en frist den 15. januar. Modellen, som blev vedtaget i 2024, havde til formål at sikre lige forudsætninger for skolernes drift og indbefattede en tredeling af økonomien. Evalueringer fra skolelederne i 2026 viste generelt tilfredshed, men påpegede udfordringer for især 1,5-spors skoler og ledelse på små skoler. På baggrund af skoleledernes input blev der udarbejdet justeringsforslag, som blandt andet foreslog ændringer i fordelingen af den socioøkonomiske pulje samt en vægtning af midlerne til små og mellemstore skoler. Børne- og Familieudvalget godkendte, at forslaget blev sendt i høring."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=7320f2d6-6213-45f9-b3bd-477ec3eef2fe&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=49dfdf48-9c51-4d03-ba51-6319458ef2dd",
+      "dato": "02.12.2026",
+      "titel": "Udvalget for Teknik og Miljø - Godkendelse af referat",
+      "kommune": "Morsø Kommune",
+      "moede": "Dagsorden 2. december 2026 kl. 08.00 Udvalget for Teknik og Miljø - Mødelokale 400, Jernbanevej 7",
+      "udvalg": "Udvalget for Teknik og Miljø",
+      "originale_links": [
+        "https://dagsordener.mors.dk/vis?id=550cd1f3-7969-45b1-bcff-89e725a7b329"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Referatet blev godkendt på Udvalget for Teknik og Miljøs møde den 2. december 2026."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=526e5e57-c01d-41ac-b9c5-1675b8026220&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=5097a638-33e4-4472-9dbf-fe70b8ef30d6",
+      "dato": "02.12.2026",
+      "titel": "Ekspropriation til biogasledning",
+      "kommune": "Mariagerfjord Kommune",
+      "moede": "Referat 2. december 2026 kl. 16.00 Udvalget for Klima og Landdistrikter 2026-2029 - Arden Rådhus, Mødelokale Skoven",
+      "udvalg": "Udvalget for Klima og Landdistrikter 2026-2029",
+      "originale_links": [
+        "https://dagsordener.mariagerfjord.dk/vis?id=b18c3901-1174-41e0-8348-626718c24ef8"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Byrådet drøftede ekspropriation af rettigheder til en gasledning fra Hærup Biogas til Hobro, da Evida Gasnet A/S ikke kunne indgå en frivillig aftale med en lodsejer. Direktøren for Teknik, Kultur og Klima havde indstillet, at byrådet beslutter ekspropriation til fordel for Evida og godkender erstatningstilbuddet. Gasledningen skal understøtte Klimaplanens mål om konvertering til grønne energikilder. Evida havde anmodet kommunen om ekspropriationsproces, og en åstedsforretning blev afholdt 26. oktober 2026. Lodsejeren ønskede ikke ledningen på sin jord, men tekniske hensyn gjorde det nødvendigt at placere ledningen der. En servitut vil begrænse jordbearbejdning til 60 cm dybde. Alle omkostninger dækkes af Evida. Indstillingen blev godkendt."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=0e67f994-0f9e-453b-9176-95ec343f218d&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=5e3cea1a-406d-497c-8086-8ebcd7d79aa1",
+      "dato": "02.12.2026",
+      "titel": "Beslutningssag: Godkendelse af dagsorden",
+      "kommune": "Rebild Kommune",
+      "moede": "Referat 2. december 2026 kl. 13.00 Børne- og Familieudvalget - Mødelokale 2A - Rådhuset i Støvring",
+      "udvalg": "Børne- og Familieudvalget",
+      "originale_links": [
+        "https://dagsordener.rebild.dk/vis?id=4172a68e-8aad-4966-8b75-bcec392e985c"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Forvaltningen indstillede, at Børne- og Familieudvalget godkendte dagsordenen. Dette blev godkendt."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=5027179f-f656-4e5a-aabd-70b7d5058963&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=612493f7-b409-4ca0-89ac-572a8931450b",
+      "dato": "02.12.2026",
+      "titel": "Udvalget for Børn, Kultur og Turismes godkendelse af referatet",
+      "kommune": "Morsø Kommune",
+      "moede": "Dagsorden 2. december 2026 kl. 14.00 Udvalget for Børn, Kultur og Turisme - Mødelokale 400",
+      "udvalg": "Udvalget for Børn, Kultur og Turisme",
+      "originale_links": [
+        "https://dagsordener.mors.dk/vis?id=9cd1de57-1b0c-4908-a39a-536ae340cbe1"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Godkendelse af referatet blev behandlet på mødet i Udvalget for Børn, Kultur og Turisme den 2. december 2026. Referatet blev godkendt."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=b2394c7b-975a-4751-882b-670c7c20291c&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=69c325bf-a68c-48e6-ba4f-404ad339fbda",
+      "dato": "02.12.2026",
+      "titel": "Orientering om Handleplan for vandløb: Status for opmåling og oprensning samt status for samarbejde med vandløbslaug og lodsejere",
+      "kommune": "Brønderslev Kommune",
+      "moede": "Referat 2. december 2026 kl. 09.00 Klima- og Beredskabsudvalget - Mødelokale 5, Dronninglund Rådhus",
+      "udvalg": "Klima- og Beredskabsudvalget",
+      "originale_links": [
+        "https://dagsordener.bronderslev.dk/vis?id=c284ad5e-c7ce-4863-ace0-81ef4741aadf"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Fagforvaltningen for Klima, Teknik og Kultur orienterede om fremskridt i handleplanen for vandløb, især vedrørende samarbejde med vandløbslaug og lodsejere samt opmåling af vandløb. Klima- og Beredskabsudvalget godkendte handleplanen den 20. august 2026, som indeholder årlige møder med lodsejere og vandløbslaug, samt opmåling af kommunens vandløb. Det første fællesmøde med vandløbslaug blev afholdt den 6. november 2026, hvor fremtidigt mødeindhold og kommunikation blev drøftet. Fagforvaltningen er ved at forberede det første offentlige vandløbsmøde den 14. januar 2027. Klima- og Beredskabsudvalget blev orienteret om opmåling den 23. september 2026, og siden er 81.852 meter vandløb blevet opmålt, hvilket udgør ca. 20% af de offentlige vandløb i kommunen. Yderligere opmålinger vil øge dette til 25%, og inklusive Voer Å vil det nå op på ca. 32%. Flere strækninger kræver oprensning, hvoraf 3.018 m ikke kan vedligeholdes på sædvanlig vis og kræver yderligere naturforbedrende tiltag. Orienteringen blev taget til efterretning af udvalget."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=0e67f994-0f9e-453b-9176-95ec343f218d&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=96849d1a-13ec-41f5-bb8c-1b9c5673107b",
+      "dato": "02.12.2026",
+      "titel": "Beslutningssag: Overførsel af økonomi til SFO-kørsel",
+      "kommune": "Rebild Kommune",
+      "moede": "Referat 2. december 2026 kl. 13.00 Børne- og Familieudvalget - Mødelokale 2A - Rådhuset i Støvring",
+      "udvalg": "Børne- og Familieudvalget",
+      "originale_links": [
+        "https://dagsordener.rebild.dk/vis?id=4172a68e-8aad-4966-8b75-bcec392e985c"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Børne- og Familieudvalget anbefalede byrådet at godkende en årlig overførsel af 800.000 kr. fra Center Familie og Handicap til Center Børn og Unge. Denne ændring skyldtes, at Center Børn og Unge fremover skulle tilbyde SFO-kørsel til elever i egne specialtilbud i stedet for at give befordring som kompensationsydelse. Beslutningen blev truffet efter overvejelser og høring om ændringer i opgavevaretagelsen grundet Barnets Lov. Midlerne blev flyttet for at dække de merudgifter, der ville opstå ved Center Børn og Unges overtagelse af SFO-kørslen. Det blev besluttet, at økonomien skulle følges tæt i fremtiden for at sikre korrekt fordeling af midlerne. Indstillingen blev anbefalet til godkendelse af byrådet."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=0e67f994-0f9e-453b-9176-95ec343f218d&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=aefd1faf-29bc-4e0a-be58-3a6e4c332faa",
+      "dato": "02.12.2026",
+      "titel": "Beslutningssag: Udmøntning af tilførsel af midler til skoleområdet",
+      "kommune": "Rebild Kommune",
+      "moede": "Referat 2. december 2026 kl. 13.00 Børne- og Familieudvalget - Mødelokale 2A - Rådhuset i Støvring",
+      "udvalg": "Børne- og Familieudvalget",
+      "originale_links": [
+        "https://dagsordener.rebild.dk/vis?id=4172a68e-8aad-4966-8b75-bcec392e985c"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Børne- og Familieudvalget behandlede forvaltningens forslag til udmøntning af tilførte midler til skoleområdet. Baggrunden var, at der var tilført midler som følge af nationale og kommunale initiativer, der skulle fordeles på en hensigtsmæssig måde. Forslaget inkluderede en central del til stigende udgifter, netværk, og lokal fordeling på skolerne. Understøttelse af visioner og læringskonsulenter i PPR var også omfattet. Der blev præsenteret beløb til udmøntning fra 2027 til 2030 inklusive midler fra Folkeskolens Kvalitetsprogram, skatteprovenuet og sænkelse af klasseloft. Børne- og Familieudvalget godkendte forslaget med en ændring: midler til læringskonsulenter og en del af netværksmidlerne skulle i stedet anvendes til at nedsætte lærernes undervisningstid. Anna Oosterhof stemte imod beslutningen, da hun ønskede at følge den oprindelige indstilling."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=55351734-3501-448b-8229-977f11f3b6f6&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=be17362e-3d66-4f88-abea-57ddc77a1f6c",
+      "dato": "02.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Referat 2. december 2026 kl. 14.00 Sundhedsudvalget - Mødelokale Johannes",
+      "udvalg": "Sundhedsudvalget",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=8dda01fa-2e68-4638-8dcb-0e9d862e695a"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Sagsnummer 00.22.02-G01-8-25 blev behandlet på et møde i Sundhedsudvalget. Mødet omfattede godkendelsen af dagsordenen, som er et fast punkt. Der var ingen fraværende medlemmer ved mødet, og dagsordenen blev godkendt uden bemærkninger. Der var ingen økonomiske konsekvenser forbundet med beslutningen, og ingen specifik lovgivning blev nævnt. Sagen blev endeligt godkendt af udvalget."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=2218138f-2d6f-4ec2-a241-e596f15e3bfb&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=cc0487a1-c048-44b4-934d-4f06bc33554d",
+      "dato": "02.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Thisted Kommune",
+      "moede": "Dagsorden 2. december 2026 kl. 13.00 Sundheds-, Kultur- og Fritidsudvalget - Det Nordatlantiske Fyr i Hanstholm",
+      "udvalg": "Sundheds-, Kultur- og Fritidsudvalget",
+      "originale_links": [
+        "https://dagsordener.thisted.dk/vis?id=fe76cb34-0d68-4008-9dc7-d23dabdc5ce2"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Dagsordenen til mødet i Sundheds-, Kultur- og Fritidsudvalget blev godkendt som første punkt på dagsordenen i overensstemmelse med forretningsordenen for de stående udvalg i Thisted Kommune. Der var intet at bemærke under politikker, strategier, planer, økonomiske eller andre konsekvenser. Sagen blev behandlet den 2. december 2026."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=55351734-3501-448b-8229-977f11f3b6f6&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=d4997ef3-756e-48f4-8185-557ba0a31a7a",
+      "dato": "02.12.2026",
+      "titel": "Meddelelser til Sundhedsudvalgets møde den 2. december 2026",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Referat 2. december 2026 kl. 14.00 Sundhedsudvalget - Mødelokale Johannes",
+      "udvalg": "Sundhedsudvalget",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=8dda01fa-2e68-4638-8dcb-0e9d862e695a"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Sundhedsudvalget havde et fast punkt på dagsordenen, hvor der blev orienteret om aktuelle emner. Det blev oplyst, at rammerne for studieture i foråret 2027 tidligere var godkendt, og der blev planlagt en tur til København den 26.-27. april 2027. Ydermere planlagdes en fælles studietur for Sundhedsudvalget og Kultur-, Fritids- og Landdistriktsudvalget den 10. maj 2027. Der blev orienteret om KL's Sundhedskonference, der skulle finde sted den 3. marts 2027 i Aalborg, og det skulle besluttes, om udvalget ville deltage, da det samme dag som et møde. Endvidere blev der orienteret om KL's Social- og Sundhedspolitisk Forum 2027 den 13.-14. maj 2027 i Aalborg. Her skulle også besluttes om deltagelse og eventuel overnatning. Punktet blev udsat, og der var ingen medlemmer fraværende."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=0660297e-844b-4161-8d98-7a40fb16281c&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=e383abc4-79b5-48da-8e11-fb0b29674403",
+      "dato": "02.12.2026",
+      "titel": "Drøftelse af møder i Fælles Rådgivende Organ den 11. november 2026",
+      "kommune": "Brønderslev Kommune",
+      "moede": "Referat 2. december 2026 kl. 13.30 Børne- og Skoleudvalget - Ungdomsskolen, Nordens Allé 1, 9700 Brønderslev",
+      "udvalg": "Børne- og Skoleudvalget",
+      "originale_links": [
+        "https://dagsordener.bronderslev.dk/vis?id=0f6bf21a-9c0d-418f-bb97-39fc0e7a1cf1"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** BS Børne- og Skoleudvalget afholdt den 11. november 2026 møder i Fælles Rådgivende Organ for dagtilbuds- og skoleområdet. Udvalget drøftede opfølgning på disse møder. Oplæg og referater fra møderne blev vedhæftet som bilag. Der var ingen personalemæssige konsekvenser af sagerne. Fagforvaltningen for Børn, Unge og Beskæftigelse havde indstillet, at udvalget skulle drøfte opfølgningen. Drøftelsen blev gennemført."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=7320f2d6-6213-45f9-b3bd-477ec3eef2fe&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=e70ea495-d20c-4412-b187-6ba38d4bd5fc",
+      "dato": "02.12.2026",
+      "titel": "Udvalget for Teknik og Miljø - Godkendelse af dagsorden",
+      "kommune": "Morsø Kommune",
+      "moede": "Dagsorden 2. december 2026 kl. 08.00 Udvalget for Teknik og Miljø - Mødelokale 400, Jernbanevej 7",
+      "udvalg": "Udvalget for Teknik og Miljø",
+      "originale_links": [
+        "https://dagsordener.mors.dk/vis?id=550cd1f3-7969-45b1-bcff-89e725a7b329"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Administrationen indstillede, at Udvalget skulle godkende dagsordenen. På mødet i Udvalget for Teknik og Miljø den 2. december 2026 blev dagsordenen godkendt med en tillægsdagsorden. Punkt 222 udgik og blev i stedet behandlet som punkt 235 på tillægsdagsordenen."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=0e67f994-0f9e-453b-9176-95ec343f218d&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=f95d96b3-feec-47ee-806d-c543a0449381",
+      "dato": "02.12.2026",
+      "titel": "Orienteringssag: Temadrøftelse af kapacitet i dagtilbud",
+      "kommune": "Rebild Kommune",
+      "moede": "Referat 2. december 2026 kl. 13.00 Børne- og Familieudvalget - Mødelokale 2A - Rådhuset i Støvring",
+      "udvalg": "Børne- og Familieudvalget",
+      "originale_links": [
+        "https://dagsordener.rebild.dk/vis?id=4172a68e-8aad-4966-8b75-bcec392e985c"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Børne- og Familieudvalget afholdt en temadrøftelse om kapacitet på dagtilbudsområdet. Forvaltningen havde indstillet, at udvalget tog orienteringen til efterretning, drøftede kapaciteten generelt, og besluttede hvilke områder der skulle undersøges yderligere. Under mødet blev et oplæg fra forvaltningen fremlagt og drøftet, og de præsenterede slides blev vedlagt referatet. Udvalget tog orienteringen til efterretning og besluttede, at forvaltningen skal udarbejde et konkret oplæg om de skitserede problemstillinger og kapacitetsudfordringer til et kommende møde. Der var ingen økonomiske konsekvenser nævnt i sagsfremstillingen."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=0e67f994-0f9e-453b-9176-95ec343f218d&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=fabe8537-84a8-4194-a756-61977b3cac82",
+      "dato": "02.12.2026",
+      "titel": "Orienteringssag: Ledelsesresumé - skoleudviklingssamtaler 2025/2026",
+      "kommune": "Rebild Kommune",
+      "moede": "Referat 2. december 2026 kl. 13.00 Børne- og Familieudvalget - Mødelokale 2A - Rådhuset i Støvring",
+      "udvalg": "Børne- og Familieudvalget",
+      "originale_links": [
+        "https://dagsordener.rebild.dk/vis?id=4172a68e-8aad-4966-8b75-bcec392e985c"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** I skoleåret 2025/2026 blev tre skoleudviklingssamtaler gennemført for alle folkeskoler i Rebild Kommune. Samtalerne fulgte et årshjul med forskellige fokuserede temaer, som blev politisk afrapporteret gennem et ledelsesresumé. Resuméet opsummerede hovedpointer og fokusområder fra samtalerne, herunder folkeskolens kvalitetsprogram, behovet for flere fagprofessionelle i undervisningen, teamsamarbejde, og det fælleskommunale børne- og ungesyn. Desuden blev temaet om anvendelse af data uddybet, herunder skolernes gode generelle præstationer. Resultater og tendenser fra nationale test og trivselsmålinger blev diskuteret som en del af samtalerne. Kommunens samlede elevfravær faldt lidt, men er fortsat under landsgennemsnittet. Børne- og Familieudvalget tog orienteringen til efterretning. Årshjulet for samtalerne justeres i 2026/2027 for fortsat udvikling."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=7a9fb62c-3b1a-4c54-b5b0-a221d4c7568d&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=68ac868b-6013-4e33-b0d0-8c67bd2cc5fe",
+      "dato": "03.12.2026",
+      "titel": "Orientering",
+      "kommune": "Mariagerfjord Kommune",
+      "moede": "Dagsorden 3. december 2026 kl. 16.15 Udvalget for Kultur og Fritid 2026-2029 - Hadsund Rådhus, Mødelokale 1, Stuen",
+      "udvalg": "Udvalget for Kultur og Fritid 2026-2029",
+      "originale_links": [
+        "https://dagsordener.mariagerfjord.dk/vis?id=be498554-0f9c-4715-9e6e-009a2993d117"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** \nDer blev givet en generel orientering til Udvalget for Kultur og Fritid, som blev taget til efterretning. Orienteringen omfattede information fra bestyrelsesmedlemmer i relevante råd, institutioner og organisationer. Mødet inkluderede også et referat fra Foreningsråds møde den 19. november i Hadsund Rådhus og drøftede emner som Aalborg som Europæisk Kulturhovedstad 2030, en oplevelsesrute fra Fyrkat til Hobro, samt en politisk aftale om scenekunstreform."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=23068e2e-3555-4490-80c8-8d093a74eafa&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=02483d29-e613-49a5-9397-337d27924ebc",
+      "dato": "07.12.2026",
+      "titel": "Årshjul 2027 Uddannelsesrådet",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Dagsorden 7. december 2026 kl. 15.00 Uddannelsesrådet - Toppedalskolen, Vilstedvej 161, 9670 Løgstør",
+      "udvalg": "Uddannelsesrådet",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=2e5ebc6b-91a5-44da-a886-c5de6917b02f"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Uddannelses- og Arbejdsmarkedsafdelingen har udarbejdet et forslag til årshjul for 2027, som skal fremlægges for Uddannelsesrådet til godkendelse. Årshjulet fordeler relevante dagsordenspunkter på de fire kvartaler og inkluderer aktuelle reformspørgsmål, høringer og større projekter. Hvert kvartalsmøde vil omfatte faste punkter som dagsordenens godkendelse, orienteringer fra ledergruppen, og opfølgning på aftaler. Der specificeres forskellige orienteringer og status på blandt andet udviklingsplaner, reformprocesser og arrangementer som DM i Skills. Godkendelse af årshjul og mødeplan for 2028 vil også blive behandlet. Uddannelsesrådet skal træffe afgørelse, og årshjulet for 2027 er udgiftsneutralt og kræver ikke særlig lovgivning."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=23068e2e-3555-4490-80c8-8d093a74eafa&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=8bf7eb3c-974d-4646-aba6-9a7c4d723698",
+      "dato": "07.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Dagsorden 7. december 2026 kl. 15.00 Uddannelsesrådet - Toppedalskolen, Vilstedvej 161, 9670 Løgstør",
+      "udvalg": "Uddannelsesrådet",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=2e5ebc6b-91a5-44da-a886-c5de6917b02f"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** \nUddannelsesrådet skal godkende dagsordenen som et fast punkt på møderne. Der er ingen bemærkninger til baggrund, forventet konsekvens, organisering og kommunikation, lovgrundlag, økonomi eller procesplan. Sagen er udgiftsneutral og afgøres i Uddannelsesrådet i overensstemmelse med forretningsordenen § 5 stk. 2. Der indstilles, at dagsordenen godkendes."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=842a50c9-f2f6-4db7-9f77-8c6c1aeec166&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=097b4918-61ea-421f-af76-b76959530d34",
+      "dato": "08.12.2026",
+      "titel": "Vedtægter - Kulturrådet",
+      "kommune": "Læsø Kommune",
+      "moede": "Dagsorden 8. december 2026 kl. 16.00 Kulturrådet 2026-2029 - Mødesalen",
+      "udvalg": "Kulturrådet 2026-2029",
+      "originale_links": [
+        "https://dagsordener.laesoe.dk/vis?id=6b23f5dc-3720-437d-9a3a-9be6531d66bf"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Social- Børne- og Kulturudvalget skal på deres kommende møde behandle Kulturrådets vedtægter. Ved den tidligere behandling blev der brugt et ældre udkast, hvorfor vedtægterne nu skal genbehandles med den nyeste version, der inkluderer juridiske tilføjelser. Kulturrådet har også tilføjet et punkt om deres repræsentation i Læsø Museums bestyrelse. Kulturrådet inviterer det politiske udvalg til at deltage i næstkommende møde for at samarbejde om de endelige vedtægter. Udvalget skal beslutte, om de kan godkende vedtægterne med eller uden kommentarer, eller give anvisninger til yderligere ændringer. Vedtægterne er formuleret for at erstatte den tidligere forretningsorden fra 2014 og for at definere Kulturrådets formål, struktur og beslutningsprocesser."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=205b4653-7d27-4ccd-98c3-fb47cb31b737&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=24df9bb1-724a-4280-a8d0-33a280ffc5e5",
+      "dato": "08.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Dagsorden 8. december 2026 kl. 09.00 Ældrerådet - Firkløveren i Vester Hornum, Hovedgaden 81, 9640 Farsø.",
+      "udvalg": "Ældrerådet",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=5a20fb96-0eaf-4223-844f-709486f2f23b"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Ældrerådet skal godkende dagsordenen. Punktet er fast på rådets dagsorden og har ingen bemærkninger til forventede konsekvenser, organisering, kommunikation, lovgrundlag eller økonomi, da det er udgiftsneutralt. Dagsordenen indstilles til godkendelse."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=f4636e71-d40a-43a8-96c2-9e997a129cc2&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=3d8caceb-9b0b-4481-bfb7-057d2f5f382b",
+      "dato": "08.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Rebild Kommune",
+      "moede": "Dagsorden 8. december 2026 kl. 17.30 Handicaprådet - Lokale ikke valgt",
+      "udvalg": "Handicaprådet",
+      "originale_links": [
+        "https://dagsordener.rebild.dk/vis?id=28a87189-3e9d-4ad0-8a25-7343d1c9a18e"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Handicaprådet skal behandle godkendelsen af dagsordenen for det kommende møde."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=f4636e71-d40a-43a8-96c2-9e997a129cc2&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=424b52c4-3b57-4150-91e9-dabfe81f1d7e",
+      "dato": "08.12.2026",
+      "titel": "Kommunikation",
+      "kommune": "Rebild Kommune",
+      "moede": "Dagsorden 8. december 2026 kl. 17.30 Handicaprådet - Lokale ikke valgt",
+      "udvalg": "Handicaprådet",
+      "originale_links": [
+        "https://dagsordener.rebild.dk/vis?id=28a87189-3e9d-4ad0-8a25-7343d1c9a18e"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Udvalget skal drøfte, om mødet giver anledning til yderligere kommunikation udadtil udover referatet."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=f97b869f-2234-4a3b-b258-bef056893a73&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=4d02e8c1-2007-4b28-9a65-e90b811fcd47",
+      "dato": "08.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Hjørring Kommune",
+      "moede": "Dagsorden 8. december 2026 kl. 17.00 Fritids- og Folkeoplysningsudvalget - Vandhuset, Børge Christensens Vej 4, 9800 Hjørring",
+      "udvalg": "Fritids- og Folkeoplysningsudvalget",
+      "originale_links": [
+        "https://dagsordener.hjoerring.dk/vis?id=860749bf-8ead-4727-9c87-604b67e32c62"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Chefen for Fritid, Udvikling og Administration indstiller, at Fritids- og Folkeoplysningsudvalget skal godkende dagsordenen."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=5090a0b7-3a21-4ed7-8026-48ee3ca0023f&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=752dbd9d-b2f8-4dcc-8878-7d642bf29879",
+      "dato": "08.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Thisted Kommune",
+      "moede": "Dagsorden 8. december 2026 kl. 09.00 Ældre-/Seniorrådet - Thy Hallen - Loftet 3",
+      "udvalg": "Ældre-/Seniorrådet",
+      "originale_links": [
+        "https://dagsordener.thisted.dk/vis?id=069778a1-3c5c-4593-b63d-147c52e6268f"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Sagstema Godkendelse af dagsorden. Mødeleder: Ole Christensen Ordstyrer: Irene Pedersen."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=205b4653-7d27-4ccd-98c3-fb47cb31b737&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=ae06eed5-c64f-4bde-803d-2d584a9e3e00",
+      "dato": "08.12.2026",
+      "titel": "Opsamling fra møder i andre udvalg og råd",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Dagsorden 8. december 2026 kl. 09.00 Ældrerådet - Firkløveren i Vester Hornum, Hovedgaden 81, 9640 Farsø.",
+      "udvalg": "Ældrerådet",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=5a20fb96-0eaf-4223-844f-709486f2f23b"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Ældrerådet skal på dagsordenen have et fast punkt med gensidig orientering om nyt fra relevante udvalg, råd og områder. Dette punkt skal sikre, at Ældrerådets medlemmer kan holde hinanden opdateret om aktiviteter og beslutninger af interesse. Disse områder omfatter blandt andet Byrådet, Økonomiudvalget, Sundhedsudvalget, Teknik-, Miljø- og Klimaudvalget samt flere andre. Ældrerådet følger også sundhedsråd og uddannelse i regionen. Dagsordenspunktet er udgiftsneutralt og kræver ikke særlig lovgrundlag eller yderligere kommunikation. Der forventes ingen bemærkelsesværdige konsekvenser af denne orientering, som skal tages til efterretning. Sagen afgøres internt i Ældrerådet."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=205b4653-7d27-4ccd-98c3-fb47cb31b737&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=b2e61789-9d3c-418d-8d86-70a35619c98f",
+      "dato": "08.12.2026",
+      "titel": "Meddelelser til Ældrerådets møde",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Dagsorden 8. december 2026 kl. 09.00 Ældrerådet - Firkløveren i Vester Hornum, Hovedgaden 81, 9640 Farsø.",
+      "udvalg": "Ældrerådet",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=5a20fb96-0eaf-4223-844f-709486f2f23b"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Ældrerådet skal under sit møde orienteres om emner af interesse, herunder et brev fra børne-, ældre- og boligministeren vedrørende ældres ret til selvbestemmelse. Der er ingen bemærkninger til forventede konsekvenser, organisering og kommunikation, lovgrundlag, økonomi eller procesplan. Sagen skal afgøres i Ældrerådet, og det indstilles, at orienteringen tages til efterretning."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=205b4653-7d27-4ccd-98c3-fb47cb31b737&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=d3a78218-4895-4e9d-9738-77ce1c72bc95",
+      "dato": "08.12.2026",
+      "titel": "Presse og kommunikation",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Dagsorden 8. december 2026 kl. 09.00 Ældrerådet - Firkløveren i Vester Hornum, Hovedgaden 81, 9640 Farsø.",
+      "udvalg": "Ældrerådet",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=5a20fb96-0eaf-4223-844f-709486f2f23b"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Ældrerådet skal på deres kommende møde drøfte, om der er emner, der ønskes omtalt i pressen. Der er ingen bemærkninger til konsekvenser, kommunikation, lovgrundlag eller økonomi i denne sammenhæng, og sagen vil blive afgjort i Ældrerådet. Punktet er udgiftsneutralt og uden bemærkninger til procesplanen. Indstillingen lægger op til, at punktet drøftes på mødet."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=e262a227-dc99-4084-9828-79c077823f3f&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=2df82311-40d3-4b7e-8e20-7ed5a3d81647",
+      "dato": "09.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Vesthimmerlands Kommune",
+      "moede": "Dagsorden 9. december 2026 kl. 15.00 Økonomiudvalget - Mødelokale Gundestrupkarret",
+      "udvalg": "Økonomiudvalget",
+      "originale_links": [
+        "https://dagsordener.vesthimmerland.dk/vis?id=7d1418eb-e99e-49d5-80d1-3f8ad0ed2cbe"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Økonomiudvalget skal behandle godkendelse af dagsordenen som et fast punkt på møderne. Sagens behandling forventes ikke at medføre nogen bemærkninger. Der er ingen aktuelle lovgivningsmæssige krav at tage hensyn til, og godkendelsen er udgiftsneutral. Økonomiudvalget træffer den endelige beslutning om godkendelsen af dagsordenen. Indstillingen er, at dagsordenen skal godkendes."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=6d821540-3f62-4010-a958-c73001bf289f&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=5a2ac1b6-c67a-4ccb-9974-189dae94b8b4",
+      "dato": "09.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Hjørring Kommune",
+      "moede": "Dagsorden 9. december 2026 kl. 15.00 Økonomiudvalget 2026-2029 - Mødelokale 122",
+      "udvalg": "Økonomiudvalget 2026-2029",
+      "originale_links": [
+        "https://dagsordener.hjoerring.dk/vis?id=1ebfffab-2c1a-4e85-b3e1-84a8962d2095"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Udvalget skal behandle godkendelse af dagsordenen."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=6d821540-3f62-4010-a958-c73001bf289f&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=7cb234f0-1bd4-4aa3-bed0-e0bf2f161fd4",
+      "dato": "09.12.2026",
+      "titel": "Delvis nedlæggelse af Gl. Sindalvej, 9870 Sindal mod Jerupvej/Bindslevvej",
+      "kommune": "Hjørring Kommune",
+      "moede": "Dagsorden 9. december 2026 kl. 15.00 Økonomiudvalget 2026-2029 - Mødelokale 122",
+      "udvalg": "Økonomiudvalget 2026-2029",
+      "originale_links": [
+        "https://dagsordener.hjoerring.dk/vis?id=1ebfffab-2c1a-4e85-b3e1-84a8962d2095"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Byrådet skal tage stilling til en delvis nedlæggelse af Gl. Sindalvej for at forbedre trafiksikkerheden i et uheldsbelastet firbenet kryds i Sindal. Teknik- og Miljøudvalget har tidligere sendt forslaget i offentlig høring, og der er indkommet 11 høringssvar. Flere høringssvar udtrykker forundring over valget af Gl. Sindalvej, da uheldene ikke implicerer trafikanter herfra, samt bekymringer om øget omvejskørsel. Administrationen anbefaler alligevel delvis nedlæggelse, da det vil omdanne krydset til et trebenet kryds, hvilket vil mindske antallet af konfliktpunkter markant. Alternativet, en rundkørsel, anses for for dyrt. Administrationen mener, at de ulemper, som nedlæggelsen vil medføre, herunder omvejskørsel og påvirkning af bløde trafikanter på alternative ruter, er begrænsede. Teknik- og Miljøudvalget står over for at beslutte, om de vil anbefale Byrådet at godkende den delvise nedlæggelse af Gl. Sindalvej."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=9b945ee3-24c8-47ba-9966-ebc6df0fdcae&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=827f7cb5-81d6-4d3a-8df7-4d2dba55a285",
+      "dato": "09.12.2026",
+      "titel": "Ekspropriation til biogasledning",
+      "kommune": "Mariagerfjord Kommune",
+      "moede": "Dagsorden 9. december 2026 kl. 16.00 Økonomiudvalget 2026-2029 - Nordre Kajgade, Mødelokale 1",
+      "udvalg": "Økonomiudvalget 2026-2029",
+      "originale_links": [
+        "https://dagsordener.mariagerfjord.dk/vis?id=85f86410-68b2-4f9d-8f48-68ffd11d9642"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Byrådet skal tage stilling til en ekspropriation af nødvendige rettigheder til en ejendom for at muliggøre etableringen af en ny gasledning fra Hærup Biogas til Hobro, da Evida Gasnet A/S ikke kunne indgå en frivillig aftale med lodsejeren. Placeringen af ledningen kan ikke ændres til rabatarealet på grund af tekniske årsager og eksisterende ledninger. Retten til området vil blive sikret gennem servitut, der tillader landbrugsdrift men forhindrer jordbearbejdning dybere end 60 cm. Lodsejeren er tilbudt kompensation efter standardtakster for tekniske anlæg i landbrugsjord. Alle udgifter i forbindelse med ekspropriationen vil blive afholdt af Evida Gasnet A/S. Etableringen er i overensstemmelse med klimamål om at konvertere gaskunder til vedvarende energikilder og fremme biogasproduktion."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=9b945ee3-24c8-47ba-9966-ebc6df0fdcae&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=8f351671-d916-4c37-bae4-5c208cde298c",
+      "dato": "09.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Mariagerfjord Kommune",
+      "moede": "Dagsorden 9. december 2026 kl. 16.00 Økonomiudvalget 2026-2029 - Nordre Kajgade, Mødelokale 1",
+      "udvalg": "Økonomiudvalget 2026-2029",
+      "originale_links": [
+        "https://dagsordener.mariagerfjord.dk/vis?id=85f86410-68b2-4f9d-8f48-68ffd11d9642"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Borgmesteren indstiller til Økonomiudvalget, at dagsordenen godkendes."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=9b945ee3-24c8-47ba-9966-ebc6df0fdcae&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=c3711fd6-6a84-4244-bb5c-691dd54d4d36",
+      "dato": "09.12.2026",
+      "titel": "Almene boligorganisationers årsregnskaber 2025 og styringsdialogmøder 2026",
+      "kommune": "Mariagerfjord Kommune",
+      "moede": "Dagsorden 9. december 2026 kl. 16.00 Økonomiudvalget 2026-2029 - Nordre Kajgade, Mødelokale 1",
+      "udvalg": "Økonomiudvalget 2026-2029",
+      "originale_links": [
+        "https://dagsordener.mariagerfjord.dk/vis?id=85f86410-68b2-4f9d-8f48-68ffd11d9642"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Mariagerfjord Kommune skal i henhold til Almenboligloven afholde årlige styringsdialogmøder med almene boligorganisationer. Dette er en orienteringssag, hvor regnskaber og referater fra møderne vil blive fremlagt for Byrådet. Kommunaldirektøren indstiller, at boligorganisationernes revisionsprotokoller og årsberetninger tages til efterretning. Formålet med møderne er at evaluere boligorganisationernes drift i henhold til lovens målsætninger. Der føres tilsyn med både lokale boligorganisationer og dem med afdelinger i kommunen. Revisionspåtegningerne er uden forbehold, men der er fremhævet behov for bl.a. mere effektive kontrolrutiner og tilstrækkelig henlæggelse til planlagt vedligeholdelse. Efter Byrådets beslutning skal referaterne offentliggøres på kommunens hjemmeside. Der er ingen økonomiske konsekvenser ved denne sag."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=71d6320b-8252-4293-9726-75c395b7e427&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=dbbc3417-65ae-401e-8335-b07510547200",
+      "dato": "09.12.2026",
+      "titel": "Økonomiudvalgets godkendelse af referatet",
+      "kommune": "Morsø Kommune",
+      "moede": "Dagsorden 9. december 2026 kl. 08.15 Økonomiudvalget - Mødelokale 400, Jernbanevej 7",
+      "udvalg": "Økonomiudvalget",
+      "originale_links": [
+        "https://dagsordener.mors.dk/vis?id=1bb61e5d-69ee-4c01-9bb9-2f8a85eb0df8"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Godkendelse af referatet."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=0690828a-8733-48b8-b5dc-a6b9627f8bba&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=ff537549-b944-4739-b779-c28ca94281b8",
+      "dato": "09.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Thisted Kommune",
+      "moede": "Dagsorden 9. december 2026 kl. 15.00 Økonomiudvalget - Mødelokale A",
+      "udvalg": "Økonomiudvalget",
+      "originale_links": [
+        "https://dagsordener.thisted.dk/vis?id=25d442c4-280b-43f1-be67-ae376ce88954"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Udvalget skal godkende dagsordenen for dagens møde i Økonomiudvalget som første punkt. Retsgrundlaget for dette er § 5 i forretningsordenen for Økonomiudvalget. Der er ingen bemærkninger vedrørende politikker, strategier, planer, økonomiske eller andre konsekvenser. Indstillingen er, at dagsordenen godkendes."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=f5b1a2c7-a55c-4f13-8649-638d4751feeb&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=46b9deb6-1e04-49c7-96e6-2817bb35aa06",
+      "dato": "10.12.2026",
+      "titel": "Underskrift af referat",
+      "kommune": "Jammerbugt Kommune",
+      "moede": "Dagsorden 10. december 2026 kl. 09.30 Seniorrådet - Aabybro, Mødelokale 77",
+      "udvalg": "Seniorrådet",
+      "originale_links": [
+        "https://dagsordener.jammerbugt.dk/vis?id=ea2eeba3-ce98-4321-9db6-0723bb96d501"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Udvalget skal underskrive og godkende referatet fra seniorrådsmødet, der fandt sted torsdag den 5. november 2026. Referatet bliver underskrevet af seniorrådsmedlemmerne."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=f5b1a2c7-a55c-4f13-8649-638d4751feeb&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=9118e524-a2b1-43cf-a561-97179fbc37b2",
+      "dato": "10.12.2026",
+      "titel": "Orientering fra formanden",
+      "kommune": "Jammerbugt Kommune",
+      "moede": "Dagsorden 10. december 2026 kl. 09.30 Seniorrådet - Aabybro, Mødelokale 77",
+      "udvalg": "Seniorrådet",
+      "originale_links": [
+        "https://dagsordener.jammerbugt.dk/vis?id=ea2eeba3-ce98-4321-9db6-0723bb96d501"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Formanden vil orientere om det kommende valg til bestyrelsen i Danske Ældreråd, der finder sted i første kvartal 2027 i udvalgte valgkredse. Der skal vælges ét bestyrelsesmedlem og én stedfortræder fra hver kreds. Valgbare kandidater er medlemmer af ældre- og seniorråd i den pågældende valgkreds, og hvert råd kan indstille op til to kandidater. Fristen for at anmelde kandidater er den 19. januar 2027, og anmeldelsen sendes til info@aeldreraad.dk. Erik Ingerslev og Gylla Brandborg har allerede meldt sig som kandidater. Der vil også være en orientering om et møde med Koordinationsudvalget i Ældresagen og Danske Ældreråds konference. Der er planlagt et dialogmøde i Viborg den 19. januar og et fællesmøde for nordjyske ældre- og seniorråd den 14. december i Regionshuset. Endvidere vil mødet omfatte drøftelser om fremtidens ældrepolitik og bestyrelsesvalgsmodeller."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=f5b1a2c7-a55c-4f13-8649-638d4751feeb&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=9924d335-8305-48e2-baa3-338c30c158da",
+      "dato": "10.12.2026",
+      "titel": "Kommende punkter til Seniorrådets dagsorden",
+      "kommune": "Jammerbugt Kommune",
+      "moede": "Dagsorden 10. december 2026 kl. 09.30 Seniorrådet - Aabybro, Mødelokale 77",
+      "udvalg": "Seniorrådet",
+      "originale_links": [
+        "https://dagsordener.jammerbugt.dk/vis?id=ea2eeba3-ce98-4321-9db6-0723bb96d501"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Seniorrådet skal på det kommende møde introduceres til den nye direktør for Social-, Sundheds- og Beskæftigelsesforvaltningen, Anja Nørby Sørensen. Der skal også drøftes praksis for medicinering af terminale borgere, både i eget hjem og på plejehjem, med deltagelse fra Visitationen. Endelig er Seniorrådets årsrapport for 2026 også på dagsordenen for diskussion."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=f5b1a2c7-a55c-4f13-8649-638d4751feeb&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=9eff4351-3b95-4f15-b3bd-a5a5d5aad683",
+      "dato": "10.12.2026",
+      "titel": "Orientering fra diverse råd, udvalg og medlemmer",
+      "kommune": "Jammerbugt Kommune",
+      "moede": "Dagsorden 10. december 2026 kl. 09.30 Seniorrådet - Aabybro, Mødelokale 77",
+      "udvalg": "Seniorrådet",
+      "originale_links": [
+        "https://dagsordener.jammerbugt.dk/vis?id=ea2eeba3-ce98-4321-9db6-0723bb96d501"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Seniorrådets medlemmer skal orienteres om de referater, som de har gennemlæst fra Sundheds- og Seniorudvalget, Klima-, Teknik og Miljøudvalget samt Kultur-, Fritids- og Landdistriktsudvalget. Desuden vil der blive givet en orientering fra Trafiksikkerhedsrådet."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=f5b1a2c7-a55c-4f13-8649-638d4751feeb&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=b81479d5-0523-47ea-a983-bc389c82603e",
+      "dato": "10.12.2026",
+      "titel": "Bemærkninger til dagsorden",
+      "kommune": "Jammerbugt Kommune",
+      "moede": "Dagsorden 10. december 2026 kl. 09.30 Seniorrådet - Aabybro, Mødelokale 77",
+      "udvalg": "Seniorrådet",
+      "originale_links": [
+        "https://dagsordener.jammerbugt.dk/vis?id=ea2eeba3-ce98-4321-9db6-0723bb96d501"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Udvalget skal tage stilling til eventuelle bemærkninger til dagsordenen for det kommende møde. Det forventes, at udvalgets medlemmer gennemgår dagsordenen for at identificere punkter, der kræver yderligere diskussion eller ændringer. Der vil blive afsat tid til at behandle forslag til justeringer, hvis nogle medlemmer har indvendinger eller spørgsmål til de foreslåede emner."
+      ]
+    }
+  ],
+  "forbehold": "AI-resuméer er sekundære kilder. Kontrollér fakta og beslutningsstatus i kommunens original. Søgningens dækning og datoafgrænsning er ikke dokumenteret. Fejl og mulige grænser står i problemer."
+}
