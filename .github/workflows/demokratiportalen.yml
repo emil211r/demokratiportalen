@@ -1,7 +1,13 @@
-name: Test Demokratiportalen
+name: Gennemgå Demokratiportalen
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "0 7 * * 1"
+      timezone: "Europe/Copenhagen"
+
+permissions:
+  contents: write
 
 jobs:
   scraper:
@@ -23,10 +29,19 @@ jobs:
       - name: Kør scraperen
         run: python demokratiportalen_agent.py
 
-      - name: Gem resultatet
+      - name: Gem resultat som artifact
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: demokratiportalen-resultat
           path: demokratiportalen_agent_data.json
           if-no-files-found: warn
+
+      - name: Kontrollér og gem resultat i repository
+        run: |
+          python -c "import json; d=json.load(open('demokratiportalen_agent_data.json', encoding='utf-8')); assert d.get('antal_punkter', 0) > 0, 'Ingen punkter fundet; den tidligere resultatfil bliver bevaret.'"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add demokratiportalen_agent_data.json
+          git diff --cached --quiet || git commit -m "Opdater Demokratiportalen-resultater"
+          git push
