@@ -1,12 +1,12 @@
 {
   "periode": {
-    "start": "2026-11-27",
-    "slut": "2026-12-14",
+    "start": "2026-11-30",
+    "slut": "2026-12-17",
     "timezone": "Europe/Copenhagen"
   },
   "soegeord": "\"Referat\" OR \"Dagsorden\"",
-  "antal_punkter": 74,
-  "antal_moeder": 38,
+  "antal_punkter": 80,
+  "antal_moeder": 42,
   "soegelog": [
     {
       "dato": "2026-11-30",
@@ -34,26 +34,14 @@
     },
     {
       "dato": "2026-12-09",
-      "antal": 8
+      "antal": 13
     },
     {
       "dato": "2026-12-10",
-      "antal": 5
+      "antal": 6
     }
   ],
   "problemer": [
-    {
-      "dato": "2026-11-27",
-      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
-    },
-    {
-      "dato": "2026-11-28",
-      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
-    },
-    {
-      "dato": "2026-11-29",
-      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
-    },
     {
       "dato": "2026-12-04",
       "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
@@ -81,6 +69,30 @@
     {
       "dato": "2026-12-14",
       "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
+    },
+    {
+      "dato": "2026-12-15",
+      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
+    },
+    {
+      "dato": "2026-12-16",
+      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
+    },
+    {
+      "dato": "2026-12-17",
+      "problem": "Ingen resultattabel modtaget; kan være en tom dag eller en fejl"
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=ac7c8c42-1bd2-40e2-9b68-b9228789fa5e&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=95b283cc-6a66-476a-b6fa-24a17e50b475",
+      "problem": "Detaljesiden blev ikke bekræftet færdig"
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=ac7c8c42-1bd2-40e2-9b68-b9228789fa5e&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=aa07f44d-5e5e-4758-b41e-b6d8d0e81e01",
+      "problem": "Detaljesiden blev ikke bekræftet færdig"
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=e315f7a9-f267-4a3a-b581-487956bf23b3&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=ece8fda2-1218-403f-9fa4-6b3774be82b4",
+      "problem": "Detaljesiden blev ikke bekræftet færdig"
     }
   ],
   "punkter": [
@@ -645,6 +657,22 @@
       ]
     },
     {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=0b8692dc-4734-484a-bccb-9b35171f12d4&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=3486ee3a-db5b-4a3a-8b1a-a5430fb5266a",
+      "dato": "02.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Thisted Kommune",
+      "moede": "Referat 2. december 2026 kl. 13.00 Sundheds-, Kultur- og Fritidsudvalget - Det Nordatlantiske Fyr i Hanstholm",
+      "udvalg": "Sundheds-, Kultur- og Fritidsudvalget",
+      "originale_links": [
+        "https://dagsordener.thisted.dk/vis?id=c8ae6452-8f6d-4b30-b46f-3dff6c80ad59"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:**"
+      ]
+    },
+    {
       "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=7320f2d6-6213-45f9-b3bd-477ec3eef2fe&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=49dfdf48-9c51-4d03-ba51-6319458ef2dd",
       "dato": "02.12.2026",
       "titel": "Udvalget for Teknik og Miljø - Godkendelse af referat",
@@ -773,22 +801,6 @@
       ]
     },
     {
-      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=2218138f-2d6f-4ec2-a241-e596f15e3bfb&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=cc0487a1-c048-44b4-934d-4f06bc33554d",
-      "dato": "02.12.2026",
-      "titel": "Godkendelse af dagsorden",
-      "kommune": "Thisted Kommune",
-      "moede": "Dagsorden 2. december 2026 kl. 13.00 Sundheds-, Kultur- og Fritidsudvalget - Det Nordatlantiske Fyr i Hanstholm",
-      "udvalg": "Sundheds-, Kultur- og Fritidsudvalget",
-      "originale_links": [
-        "https://dagsordener.thisted.dk/vis?id=fe76cb34-0d68-4008-9dc7-d23dabdc5ce2"
-      ],
-      "faerdig": true,
-      "status": "matchet_kontroller",
-      "ai_resumer": [
-        "**Opsummering:** Dagsordenen til mødet i Sundheds-, Kultur- og Fritidsudvalget blev godkendt som første punkt på dagsordenen i overensstemmelse med forretningsordenen for de stående udvalg i Thisted Kommune. Der var intet at bemærke under politikker, strategier, planer, økonomiske eller andre konsekvenser. Sagen blev behandlet den 2. december 2026."
-      ]
-    },
-    {
       "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=55351734-3501-448b-8229-977f11f3b6f6&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=d4997ef3-756e-48f4-8185-557ba0a31a7a",
       "dato": "02.12.2026",
       "titel": "Meddelelser til Sundhedsudvalgets møde den 2. december 2026",
@@ -869,19 +881,19 @@
       ]
     },
     {
-      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=7a9fb62c-3b1a-4c54-b5b0-a221d4c7568d&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=68ac868b-6013-4e33-b0d0-8c67bd2cc5fe",
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=93d0240b-2c21-4d4c-9834-62574392731c&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=9700e502-ea8e-4f72-a2b8-b4a7b21308f0",
       "dato": "03.12.2026",
       "titel": "Orientering",
       "kommune": "Mariagerfjord Kommune",
-      "moede": "Dagsorden 3. december 2026 kl. 16.15 Udvalget for Kultur og Fritid 2026-2029 - Hadsund Rådhus, Mødelokale 1, Stuen",
+      "moede": "Referat 3. december 2026 kl. 16.15 Udvalget for Kultur og Fritid 2026-2029 - Hadsund Rådhus, Mødelokale 1, Stuen",
       "udvalg": "Udvalget for Kultur og Fritid 2026-2029",
       "originale_links": [
-        "https://dagsordener.mariagerfjord.dk/vis?id=be498554-0f9c-4715-9e6e-009a2993d117"
+        "https://dagsordener.mariagerfjord.dk/vis?id=4704be62-c183-4be7-9228-01420feb9fe6"
       ],
       "faerdig": true,
       "status": "matchet_kontroller",
       "ai_resumer": [
-        "**Opsummering:** \nDer blev givet en generel orientering til Udvalget for Kultur og Fritid, som blev taget til efterretning. Orienteringen omfattede information fra bestyrelsesmedlemmer i relevante råd, institutioner og organisationer. Mødet inkluderede også et referat fra Foreningsråds møde den 19. november i Hadsund Rådhus og drøftede emner som Aalborg som Europæisk Kulturhovedstad 2030, en oplevelsesrute fra Fyrkat til Hobro, samt en politisk aftale om scenekunstreform."
+        "**Opsummering:**"
       ]
     },
     {
@@ -1061,6 +1073,22 @@
       ]
     },
     {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=d6169a2a-3d59-4887-9ca8-d4d12603ada9&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=297571e8-b5ec-4c53-a8d9-f5d0dc806fc2",
+      "dato": "09.12.2026",
+      "titel": "18. Medlemsforslag fra Jes Lunde, Radikale Venstre vedr. \"Én indgang til kommunen\"",
+      "kommune": "Aalborg Kommune",
+      "moede": "Aalborg Kommune 9. december 2026 - dagsorden fra Økonomiudvalget",
+      "udvalg": "Økonomiudvalget",
+      "originale_links": [
+        "https://www.aalborg.dk/politik-og-indflydelse/politiske-udvalg/oekonomiudvalget/vis-referat?id=31&moedetitel=2026-12-09%2008.30"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Jes Lunde fra Radikale Venstre har anmodet om, at Økonomiudvalget på deres møde den 9. december 2026 diskuterer status på implementeringen af \"En indgang\" for virksomheder, der ønsker at etablere sig eller udvide i Aalborg Kommune. Økonomiudvalget havde i februar 2023 besluttet, at én koordinerende sagsbehandler skulle håndtere komplekse sager for at sikre en effektiv proces. Erhverv Norddanmark har dog ved et møde den 23. november 2026 meddelt, at denne funktion ikke er fuldt implementeret. Udvalget planlægger at fastsætte en deadline for fuld implementering inden midten af 2027 og ønsker at drøfte opgavens løsning med Erhvervsrådets medlemmer efter sommerferien 2027. Kommunens mål er at forbedre sagsbehandling for erhvervslivet ved at være en samarbejdsdygtig og procesmæssigt tydelig partner, samtidig med at de opfylder lovgivningens krav til natur, miljø og nabohensyn."
+      ]
+    },
+    {
       "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=e262a227-dc99-4084-9828-79c077823f3f&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=2df82311-40d3-4b7e-8e20-7ed5a3d81647",
       "dato": "09.12.2026",
       "titel": "Godkendelse af dagsorden",
@@ -1077,35 +1105,35 @@
       ]
     },
     {
-      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=6d821540-3f62-4010-a958-c73001bf289f&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=5a2ac1b6-c67a-4ccb-9974-189dae94b8b4",
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=09fd2947-bc38-43d3-bf00-b1bf28b1b8fa&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=358d03ef-81fd-48d4-8c7e-ca318082337f",
       "dato": "09.12.2026",
-      "titel": "Godkendelse af dagsorden",
-      "kommune": "Hjørring Kommune",
-      "moede": "Dagsorden 9. december 2026 kl. 15.00 Økonomiudvalget 2026-2029 - Mødelokale 122",
-      "udvalg": "Økonomiudvalget 2026-2029",
+      "titel": "Orientering om styringsdialogmøder med de almene boligorganisationer i 2026",
+      "kommune": "Jammerbugt Kommune",
+      "moede": "Dagsorden 9. december 2026 kl. 14.00 Økonomiudvalg - Aabybro, Byrådssalen",
+      "udvalg": "Økonomiudvalg",
       "originale_links": [
-        "https://dagsordener.hjoerring.dk/vis?id=1ebfffab-2c1a-4e85-b3e1-84a8962d2095"
+        "https://dagsordener.jammerbugt.dk/vis?id=c96543d1-b7cb-4896-ab69-ac7b2ce400e5"
       ],
       "faerdig": true,
       "status": "matchet_kontroller",
       "ai_resumer": [
-        "**Opsummering:** Udvalget skal behandle godkendelse af dagsordenen."
+        "**Opsummering:** Økonomiudvalget skal den 9. december 2026 og Kommunalbestyrelsen den 17. december 2026 orienteres om afholdte styringsdialogmøder med almene boligorganisationer. Disse møder er gennemført i overensstemmelse med almenboligloven og den indgåede aftale med de involverede boligorganisationer. Møderne omhandler bl.a. regnskaber, styringsrapporter, vedligeholdelsesplaner og beboerdemokrati. Der fokuseres også på nøgletal for effektiviteten af driften og huslejeniveau. Domea Aabybro og Lejerbo Aalborg har udfordringer med underskud og har involveret Landsbyggefonden i økonomiske genopretningsplaner. Referater fra møderne, indeholdende status og aftaler, vil blive offentliggjort på kommunens hjemmeside som et lovkrav."
       ]
     },
     {
-      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=6d821540-3f62-4010-a958-c73001bf289f&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=7cb234f0-1bd4-4aa3-bed0-e0bf2f161fd4",
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=09fd2947-bc38-43d3-bf00-b1bf28b1b8fa&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=7d6576bf-45c8-42aa-8fd6-112ff25948b0",
       "dato": "09.12.2026",
-      "titel": "Delvis nedlæggelse af Gl. Sindalvej, 9870 Sindal mod Jerupvej/Bindslevvej",
-      "kommune": "Hjørring Kommune",
-      "moede": "Dagsorden 9. december 2026 kl. 15.00 Økonomiudvalget 2026-2029 - Mødelokale 122",
-      "udvalg": "Økonomiudvalget 2026-2029",
+      "titel": "Godkendelse af etablering af NORDIG I/S som fælleskommunal it-driftsenhed for de 11 nordjyske kommuner",
+      "kommune": "Jammerbugt Kommune",
+      "moede": "Dagsorden 9. december 2026 kl. 14.00 Økonomiudvalg - Aabybro, Byrådssalen",
+      "udvalg": "Økonomiudvalg",
       "originale_links": [
-        "https://dagsordener.hjoerring.dk/vis?id=1ebfffab-2c1a-4e85-b3e1-84a8962d2095"
+        "https://dagsordener.jammerbugt.dk/vis?id=c96543d1-b7cb-4896-ab69-ac7b2ce400e5"
       ],
       "faerdig": true,
       "status": "matchet_kontroller",
       "ai_resumer": [
-        "**Opsummering:** Byrådet skal tage stilling til en delvis nedlæggelse af Gl. Sindalvej for at forbedre trafiksikkerheden i et uheldsbelastet firbenet kryds i Sindal. Teknik- og Miljøudvalget har tidligere sendt forslaget i offentlig høring, og der er indkommet 11 høringssvar. Flere høringssvar udtrykker forundring over valget af Gl. Sindalvej, da uheldene ikke implicerer trafikanter herfra, samt bekymringer om øget omvejskørsel. Administrationen anbefaler alligevel delvis nedlæggelse, da det vil omdanne krydset til et trebenet kryds, hvilket vil mindske antallet af konfliktpunkter markant. Alternativet, en rundkørsel, anses for for dyrt. Administrationen mener, at de ulemper, som nedlæggelsen vil medføre, herunder omvejskørsel og påvirkning af bløde trafikanter på alternative ruter, er begrænsede. Teknik- og Miljøudvalget står over for at beslutte, om de vil anbefale Byrådet at godkende den delvise nedlæggelse af Gl. Sindalvej."
+        "**Opsummering:** Kommunalbestyrelsen skal godkende oprettelsen af det fælleskommunale it-driftscenter NORDIG som § 60-selskab, samt vedtægter og økonomiske principper for selskabet. De nordjyske kommuner har længe ønsket et tættere samarbejde om it-drift for at styrke it-sikkerhed og faglige miljøer samt imødegå rekrutteringsudfordringer. Planen er at etablere NORDIG pr. 1. januar 2027, hvor kommunernes it-drift gradvist overdrages til selskabet frem til udgangen af 2027. Finansieringen skal foregå i tre faser, hvor ejerskabsfordelingen sker efter indbyggertal. Vedtægterne, udarbejdet i samarbejde med Kammeradvokaten, foreslår Aalborg Kommune som hjemsted og administrationskommune. Medarbejderinddragelse er prioriteret med lokale informationsmøder og dialog i MED-organisationen. Hvis godkendelsen opnås fra de 11 kommuner og Ankestyrelsen, sættes selskabet i gang fra 2027. Nyt om økonomiske konsekvenser og virksomhedsoverdragelse forelægges kommunalbestyrelsen i foråret 2027."
       ]
     },
     {
@@ -1141,6 +1169,70 @@
       ]
     },
     {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=ac7c8c42-1bd2-40e2-9b68-b9228789fa5e&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=95b283cc-6a66-476a-b6fa-24a17e50b475",
+      "dato": "09.12.2026",
+      "titel": "Delvis nedlæggelse af Gl. Sindalvej, 9870 Sindal mod Jerupvej/Bindslevvej",
+      "kommune": "Hjørring Kommune",
+      "moede": "Dagsorden 9. december 2026 kl. 15.00 Økonomiudvalget 2026-2029 - Mødelokale 122",
+      "udvalg": "Økonomiudvalget 2026-2029",
+      "originale_links": [
+        "https://dagsordener.hjoerring.dk/vis?id=5cb1917b-9973-41f4-ae2c-148191468322"
+      ],
+      "faerdig": false,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:**"
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=09fd2947-bc38-43d3-bf00-b1bf28b1b8fa&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=a643ecf3-d400-4b7f-a492-18b266215205",
+      "dato": "09.12.2026",
+      "titel": "Godkendelse af fortsat elektronisk formidling samt overvejelser vedrørende kommunalbestyrelsesmedlemmernes behov for IT-udstyr og abonnementer.",
+      "kommune": "Jammerbugt Kommune",
+      "moede": "Dagsorden 9. december 2026 kl. 14.00 Økonomiudvalg - Aabybro, Byrådssalen",
+      "udvalg": "Økonomiudvalg",
+      "originale_links": [
+        "https://dagsordener.jammerbugt.dk/vis?id=c96543d1-b7cb-4896-ab69-ac7b2ce400e5"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:** Der lægges op til at godkende fortsat elektronisk formidling af materiale til kommunalbestyrelsesmedlemmerne samt at overveje kommunalbestyrelsens behov for IT-udstyr og abonnementer. Indstillingen omfatter fastholdelse af den nuværende ordning med iPads. Der skal dog være valgfrihed mellem en PC med simkort eller en iPad med simkort. Mulighederne for at udvide abonnementer, herunder NB-Økonomi, diskuteres også. Forslaget inkluderer eventuelle tillægsbevillinger for udstyr, som kommunalbestyrelsen måtte vælge at stille til rådighed, da der ikke er budget til en udvidelse af den nuværende \"IT-pakke\". Økonomiudvalget skal træffe en beslutning den 9. december 2026, hvorefter Kommunalbestyrelsen behandles sagen den 17. december 2026."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=ac7c8c42-1bd2-40e2-9b68-b9228789fa5e&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=aa07f44d-5e5e-4758-b41e-b6d8d0e81e01",
+      "dato": "09.12.2026",
+      "titel": "Godkendelse af dagsorden",
+      "kommune": "Hjørring Kommune",
+      "moede": "Dagsorden 9. december 2026 kl. 15.00 Økonomiudvalget 2026-2029 - Mødelokale 122",
+      "udvalg": "Økonomiudvalget 2026-2029",
+      "originale_links": [
+        "https://dagsordener.hjoerring.dk/vis?id=5cb1917b-9973-41f4-ae2c-148191468322"
+      ],
+      "faerdig": false,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:**"
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=74e18f22-9f08-48f8-a271-c9f50ed8e8fb&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=acc91af9-4ebf-4dd7-9857-bb79a3f12f6f",
+      "dato": "09.12.2026",
+      "titel": "Godkendelse af referat",
+      "kommune": "Mariagerfjord Kommune",
+      "moede": "Dagsorden 9. december 2026 kl. 17.30 Landdistriktsrådet - Astrup Kro",
+      "udvalg": "Landdistriktsrådet",
+      "originale_links": [
+        "https://dagsordener.mariagerfjord.dk/vis?id=5d201202-7d2e-4215-8c49-fff340911a35"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:**"
+      ]
+    },
+    {
       "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=9b945ee3-24c8-47ba-9966-ebc6df0fdcae&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=c3711fd6-6a84-4244-bb5c-691dd54d4d36",
       "dato": "09.12.2026",
       "titel": "Almene boligorganisationers årsregnskaber 2025 og styringsdialogmøder 2026",
@@ -1157,20 +1249,18 @@
       ]
     },
     {
-      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=71d6320b-8252-4293-9726-75c395b7e427&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=dbbc3417-65ae-401e-8335-b07510547200",
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=e315f7a9-f267-4a3a-b581-487956bf23b3&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=ece8fda2-1218-403f-9fa4-6b3774be82b4",
       "dato": "09.12.2026",
       "titel": "Økonomiudvalgets godkendelse af referatet",
       "kommune": "Morsø Kommune",
       "moede": "Dagsorden 9. december 2026 kl. 08.15 Økonomiudvalget - Mødelokale 400, Jernbanevej 7",
       "udvalg": "Økonomiudvalget",
       "originale_links": [
-        "https://dagsordener.mors.dk/vis?id=1bb61e5d-69ee-4c01-9bb9-2f8a85eb0df8"
+        "https://dagsordener.mors.dk/vis?id=c3fb718f-2a2b-45f2-8ff5-c6702e755f94"
       ],
-      "faerdig": true,
-      "status": "matchet_kontroller",
-      "ai_resumer": [
-        "**Opsummering:** Godkendelse af referatet."
-      ]
+      "faerdig": false,
+      "status": "uklar_eller_manglende_kobling",
+      "ai_resumer": []
     },
     {
       "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=0690828a-8733-48b8-b5dc-a6b9627f8bba&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=ff537549-b944-4739-b779-c28ca94281b8",
@@ -1202,6 +1292,22 @@
       "status": "matchet_kontroller",
       "ai_resumer": [
         "**Opsummering:** Udvalget skal underskrive og godkende referatet fra seniorrådsmødet, der fandt sted torsdag den 5. november 2026. Referatet bliver underskrevet af seniorrådsmedlemmerne."
+      ]
+    },
+    {
+      "link": "https://demokratiportalen.gravercentret.dk/Databasen/?moede_id=6a41174e-8818-40e4-acd2-42c842d70b82&q=%22Referat%22+OR+%22Dagsorden%22&punkt_id=8be989eb-4474-41fa-b5fa-bdd2fdbd53d0",
+      "dato": "10.12.2026",
+      "titel": "Morsø Fodslaw - Vedtægtsændringer",
+      "kommune": "Morsø Kommune",
+      "moede": "Dagsorden 10. december 2026 kl. 17.15 Folkeoplysningsudvalget - Mødelokale 501A",
+      "udvalg": "Folkeoplysningsudvalget",
+      "originale_links": [
+        "https://dagsordener.mors.dk/vis?id=62063040-924b-4e17-a233-a44d91e42275"
+      ],
+      "faerdig": true,
+      "status": "matchet_kontroller",
+      "ai_resumer": [
+        "**Opsummering:**"
       ]
     },
     {
